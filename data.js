@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-11-28 16:49:27 UTC",
-    "display_time_ist": "28 Nov 2026, 10:19 PM",
-    "display_time_et": "28 Nov 2026, 11:49 AM",
-    "display_time": "28 Nov 2026, 10:19 PM",
+    "generated_at_utc": "2026-11-29 07:15:30 UTC",
+    "display_time_ist": "29 Nov 2026, 12:45 PM",
+    "display_time_et": "29 Nov 2026, 02:15 AM",
+    "display_time": "29 Nov 2026, 12:45 PM",
     "status": "success"
   },
   "treasury": {
@@ -31173,7 +31173,7 @@ const MACRO_DATA = {
           "price": 92.45
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "price": 92.99
         }
       ],
@@ -36401,8 +36401,8 @@ const MACRO_DATA = {
       "prev_day_price": 1.311,
       "abs_change": -0.001,
       "pct_change": -0.08,
-      "month_abs_change": -0.023,
-      "month_pct_change": -1.73,
+      "month_abs_change": -0.028,
+      "month_pct_change": -2.1,
       "timeseries": [
         {
           "date": "2021-11-29",
@@ -41603,6 +41603,10 @@ const MACRO_DATA = {
         {
           "date": "2026-11-27",
           "price": 1.311
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1.31
         }
       ],
       "name": "GBP / USD",
@@ -66716,7 +66720,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-11-27",
-          "price": 3639.6
+          "price": 3668.5
         }
       ],
       "name": "Gold (Comex)",
@@ -71762,7 +71766,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-11-27",
-          "price": 95.44
+          "price": 90.84
         }
       ],
       "name": "Brent Crude Oil",
