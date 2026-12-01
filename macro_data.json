@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-30 21:19:52 UTC",
-    "display_time_ist": "01 Dec 2026, 02:49 AM",
-    "display_time_et": "30 Nov 2026, 04:19 PM",
-    "display_time": "01 Dec 2026, 02:49 AM",
+    "generated_at_utc": "2026-12-01 15:58:25 UTC",
+    "display_time_ist": "01 Dec 2026, 09:28 PM",
+    "display_time_et": "01 Dec 2026, 10:58 AM",
+    "display_time": "01 Dec 2026, 09:28 PM",
     "status": "success"
   },
   "treasury": {
@@ -20762,17 +20762,13 @@
   "markets": {
     "USD_JPY": {
       "symbol": "JPY=X",
-      "current_price": 159.593,
-      "prev_day_price": 159.281,
-      "abs_change": 0.312,
-      "pct_change": 0.2,
-      "month_abs_change": 1.789,
-      "month_pct_change": 1.13,
+      "current_price": 160.247,
+      "prev_day_price": 159.561,
+      "abs_change": 0.686,
+      "pct_change": 0.43,
+      "month_abs_change": 2.57,
+      "month_pct_change": 1.63,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 113.804
-        },
         {
           "date": "2021-12-01",
           "price": 113.299
@@ -25967,7 +25963,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 159.593
+          "price": 159.561
+        },
+        {
+          "date": "2026-12-01",
+          "price": 160.247
         }
       ],
       "name": "USD / JPY",
@@ -25976,17 +25976,13 @@
     },
     "USD_INR": {
       "symbol": "USDINR=X",
-      "current_price": 92.29,
-      "prev_day_price": 92.45,
-      "abs_change": -0.16,
-      "pct_change": -0.17,
-      "month_abs_change": -2.862,
-      "month_pct_change": -3.01,
+      "current_price": 92.49,
+      "prev_day_price": 92.988,
+      "abs_change": -0.498,
+      "pct_change": -0.54,
+      "month_abs_change": -2.415,
+      "month_pct_change": -2.54,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 75.055
-        },
         {
           "date": "2021-12-01",
           "price": 75.051
@@ -31181,7 +31177,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 92.29
+          "price": 92.988
+        },
+        {
+          "date": "2026-12-01",
+          "price": 92.49
         }
       ],
       "name": "USD / INR",
@@ -31190,17 +31190,13 @@
     },
     "EUR_USD": {
       "symbol": "EURUSD=X",
-      "current_price": 1.089,
-      "prev_day_price": 1.097,
-      "abs_change": -0.008,
-      "pct_change": -0.76,
-      "month_abs_change": -0.029,
-      "month_pct_change": -2.62,
+      "current_price": 1.088,
+      "prev_day_price": 1.093,
+      "abs_change": -0.005,
+      "pct_change": -0.46,
+      "month_abs_change": -0.028,
+      "month_pct_change": -2.51,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 1.129
-        },
         {
           "date": "2021-12-01",
           "price": 1.133
@@ -36395,7 +36391,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 1.089
+          "price": 1.093
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1.088
         }
       ],
       "name": "EUR / USD",
@@ -36404,17 +36404,13 @@
     },
     "GBP_USD": {
       "symbol": "GBPUSD=X",
-      "current_price": 1.304,
-      "prev_day_price": 1.311,
+      "current_price": 1.303,
+      "prev_day_price": 1.31,
       "abs_change": -0.007,
-      "pct_change": -0.54,
-      "month_abs_change": -0.034,
-      "month_pct_change": -2.55,
+      "pct_change": -0.53,
+      "month_abs_change": -0.036,
+      "month_pct_change": -2.69,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 1.332
-        },
         {
           "date": "2021-12-01",
           "price": 1.33
@@ -41609,7 +41605,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 1.304
+          "price": 1.31
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1.303
         }
       ],
       "name": "GBP / USD",
@@ -41618,12 +41618,12 @@
     },
     "SP500": {
       "symbol": "^GSPC",
-      "current_price": 7344.73,
-      "prev_day_price": 7297.49,
-      "abs_change": 47.24,
-      "pct_change": 0.65,
-      "month_abs_change": -375.66,
-      "month_pct_change": -4.87,
+      "current_price": 7407.74,
+      "prev_day_price": 7344.73,
+      "abs_change": 63.01,
+      "pct_change": 0.86,
+      "month_abs_change": -172.33,
+      "month_pct_change": -2.27,
       "timeseries": [
         {
           "date": "2021-12-01",
@@ -46640,6 +46640,10 @@
         {
           "date": "2026-11-30",
           "price": 7344.73
+        },
+        {
+          "date": "2026-12-01",
+          "price": 7407.74
         }
       ],
       "name": "S&P 500",
@@ -46648,12 +46652,12 @@
     },
     "NASDAQ100": {
       "symbol": "^NDX",
-      "current_price": 27065.432,
-      "prev_day_price": 26726.391,
-      "abs_change": 339.041,
-      "pct_change": 1.27,
-      "month_abs_change": -2337.078,
-      "month_pct_change": -7.95,
+      "current_price": 27439.586,
+      "prev_day_price": 27065.43,
+      "abs_change": 374.156,
+      "pct_change": 1.38,
+      "month_abs_change": -945.264,
+      "month_pct_change": -3.33,
       "timeseries": [
         {
           "date": "2021-12-01",
@@ -51669,7 +51673,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 27065.432
+          "price": 27065.43
+        },
+        {
+          "date": "2026-12-01",
+          "price": 27439.586
         }
       ],
       "name": "Nasdaq 100",
@@ -51678,17 +51686,13 @@
     },
     "NIFTY50": {
       "symbol": "^NSEI",
-      "current_price": 26150.55,
-      "prev_day_price": 25884.5,
-      "abs_change": 266.05,
-      "pct_change": 1.03,
-      "month_abs_change": 3400.8,
-      "month_pct_change": 14.95,
+      "current_price": 25893.25,
+      "prev_day_price": 26150.551,
+      "abs_change": -257.301,
+      "pct_change": -0.98,
+      "month_abs_change": 2956.5,
+      "month_pct_change": 12.89,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 16983.199
-        },
         {
           "date": "2021-12-01",
           "price": 17166.9
@@ -56620,6 +56624,14 @@
         {
           "date": "2026-11-27",
           "price": 25607.199
+        },
+        {
+          "date": "2026-11-30",
+          "price": 26150.551
+        },
+        {
+          "date": "2026-12-01",
+          "price": 25893.25
         }
       ],
       "name": "Nifty 50",
@@ -56628,17 +56640,13 @@
     },
     "VIX": {
       "symbol": "^VIX",
-      "current_price": 22.04,
-      "prev_day_price": 23.81,
-      "abs_change": -1.77,
-      "pct_change": -7.43,
-      "month_abs_change": 2.62,
-      "month_pct_change": 13.49,
+      "current_price": 19.82,
+      "prev_day_price": 21.96,
+      "abs_change": -2.14,
+      "pct_change": -9.74,
+      "month_abs_change": -1.33,
+      "month_pct_change": -6.29,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 27.19
-        },
         {
           "date": "2021-12-01",
           "price": 31.12
@@ -61665,7 +61673,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 22.04
+          "price": 21.96
+        },
+        {
+          "date": "2026-12-01",
+          "price": 19.82
         }
       ],
       "name": "CBOE Volatility Index (VIX)",
@@ -61674,17 +61686,13 @@
     },
     "GOLD": {
       "symbol": "GC=F",
-      "current_price": 3653.4,
-      "prev_day_price": 3639.6,
-      "abs_change": 13.8,
-      "pct_change": 0.38,
-      "month_abs_change": -378.0,
-      "month_pct_change": -9.38,
+      "current_price": 3636.9,
+      "prev_day_price": 3665.8,
+      "abs_change": -28.9,
+      "pct_change": -0.79,
+      "month_abs_change": -262.0,
+      "month_pct_change": -6.72,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 1773.6
-        },
         {
           "date": "2021-12-01",
           "price": 1784.3
@@ -66711,7 +66719,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 3653.4
+          "price": 3665.8
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3636.9
         }
       ],
       "name": "Gold (Comex)",
@@ -66720,17 +66732,13 @@
     },
     "BRENT_OIL": {
       "symbol": "BZ=F",
-      "current_price": 88.25,
-      "prev_day_price": 95.44,
-      "abs_change": -7.19,
-      "pct_change": -7.53,
-      "month_abs_change": -26.63,
-      "month_pct_change": -23.18,
+      "current_price": 91.8,
+      "prev_day_price": 95.66,
+      "abs_change": -3.86,
+      "pct_change": -4.04,
+      "month_abs_change": -25.84,
+      "month_pct_change": -21.97,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 70.57
-        },
         {
           "date": "2021-12-01",
           "price": 68.87
@@ -71757,7 +71765,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 88.25
+          "price": 95.66
+        },
+        {
+          "date": "2026-12-01",
+          "price": 91.8
         }
       ],
       "name": "Brent Crude Oil",
@@ -71766,17 +71778,13 @@
     },
     "WTI_OIL": {
       "symbol": "CL=F",
-      "current_price": 82.67,
-      "prev_day_price": 83.08,
-      "abs_change": -0.41,
-      "pct_change": -0.49,
-      "month_abs_change": -19.33,
-      "month_pct_change": -18.95,
+      "current_price": 86.36,
+      "prev_day_price": 82.4,
+      "abs_change": 3.96,
+      "pct_change": 4.81,
+      "month_abs_change": -17.76,
+      "month_pct_change": -17.06,
       "timeseries": [
-        {
-          "date": "2021-11-30",
-          "price": 66.18
-        },
         {
           "date": "2021-12-01",
           "price": 65.57
@@ -76799,7 +76807,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 82.67
+          "price": 82.4
+        },
+        {
+          "date": "2026-12-01",
+          "price": 86.36
         }
       ],
       "name": "WTI Crude Oil",
