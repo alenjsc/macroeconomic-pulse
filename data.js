@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-05 17:08:21 UTC",
-    "display_time_ist": "05 Dec 2026, 10:38 PM",
-    "display_time_et": "05 Dec 2026, 12:08 PM",
-    "display_time": "05 Dec 2026, 10:38 PM",
+    "generated_at_utc": "2026-12-06 07:23:06 UTC",
+    "display_time_ist": "06 Dec 2026, 12:53 PM",
+    "display_time_et": "06 Dec 2026, 02:23 AM",
+    "display_time": "06 Dec 2026, 12:53 PM",
     "status": "success"
   },
   "treasury": {
@@ -31233,7 +31233,7 @@ const MACRO_DATA = {
           "price": 92.25
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "price": 92.98
         }
       ],
@@ -36458,11 +36458,11 @@ const MACRO_DATA = {
     "GBP_USD": {
       "symbol": "GBPUSD=X",
       "current_price": 1.299,
-      "prev_day_price": 1.302,
-      "abs_change": -0.003,
-      "pct_change": -0.25,
-      "month_abs_change": -0.049,
-      "month_pct_change": -3.65,
+      "prev_day_price": 1.297,
+      "abs_change": 0.002,
+      "pct_change": 0.14,
+      "month_abs_change": -0.047,
+      "month_pct_change": -3.51,
       "timeseries": [
         {
           "date": "2021-12-06",
@@ -41663,6 +41663,10 @@ const MACRO_DATA = {
         {
           "date": "2026-12-04",
           "price": 1.297
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1.299
         }
       ],
       "name": "GBP / USD",
