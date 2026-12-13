@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-12 23:59:38 UTC",
-    "display_time_ist": "13 Dec 2026, 05:29 AM",
-    "display_time_et": "12 Dec 2026, 06:59 PM",
-    "display_time": "13 Dec 2026, 05:29 AM",
+    "generated_at_utc": "2026-12-13 13:16:53 UTC",
+    "display_time_ist": "13 Dec 2026, 06:46 PM",
+    "display_time_et": "13 Dec 2026, 08:16 AM",
+    "display_time": "13 Dec 2026, 06:46 PM",
     "status": "success"
   },
   "treasury": {
@@ -31337,7 +31337,7 @@ const MACRO_DATA = {
           "price": 92.746
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "price": 92.42
         }
       ],
@@ -71930,7 +71930,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-11",
-          "price": 84.77
+          "price": 83.04
         }
       ],
       "name": "Brent Crude Oil",
