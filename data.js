@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-19 04:59:53 UTC",
-    "display_time_ist": "19 Dec 2026, 10:29 AM",
-    "display_time_et": "18 Dec 2026, 11:59 PM",
-    "display_time": "19 Dec 2026, 10:29 AM",
+    "generated_at_utc": "2026-12-19 14:04:26 UTC",
+    "display_time_ist": "19 Dec 2026, 07:34 PM",
+    "display_time_et": "19 Dec 2026, 09:04 AM",
+    "display_time": "19 Dec 2026, 07:34 PM",
     "status": "success"
   },
   "treasury": {
@@ -31428,11 +31428,11 @@ const MACRO_DATA = {
     "EUR_USD": {
       "symbol": "EURUSD=X",
       "current_price": 1.067,
-      "prev_day_price": 1.067,
-      "abs_change": 0.0,
-      "pct_change": 0.01,
+      "prev_day_price": 1.073,
+      "abs_change": -0.006,
+      "pct_change": -0.57,
       "month_abs_change": -0.03,
-      "month_pct_change": -2.73,
+      "month_pct_change": -2.74,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -36633,6 +36633,10 @@ const MACRO_DATA = {
         {
           "date": "2026-12-18",
           "price": 1.073
+        },
+        {
+          "date": "2026-12-19",
+          "price": 1.067
         }
       ],
       "name": "EUR / USD",
@@ -36642,11 +36646,11 @@ const MACRO_DATA = {
     "GBP_USD": {
       "symbol": "GBPUSD=X",
       "current_price": 1.277,
-      "prev_day_price": 1.276,
-      "abs_change": 0.001,
-      "pct_change": 0.08,
-      "month_abs_change": -0.038,
-      "month_pct_change": -2.89,
+      "prev_day_price": 1.279,
+      "abs_change": -0.002,
+      "pct_change": -0.14,
+      "month_abs_change": -0.032,
+      "month_pct_change": -2.43,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -41847,6 +41851,10 @@ const MACRO_DATA = {
         {
           "date": "2026-12-18",
           "price": 1.279
+        },
+        {
+          "date": "2026-12-19",
+          "price": 1.277
         }
       ],
       "name": "GBP / USD",
@@ -51914,7 +51922,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-18",
-          "price": 27826.762
+          "price": 27826.76
         }
       ],
       "name": "Nasdaq 100",
@@ -56881,8 +56889,8 @@ const MACRO_DATA = {
       "prev_day_price": 20.38,
       "abs_change": -2.99,
       "pct_change": -14.67,
-      "month_abs_change": -7.17,
-      "month_pct_change": -29.19,
+      "month_abs_change": -11.05,
+      "month_pct_change": -38.85,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -61325,6 +61333,10 @@ const MACRO_DATA = {
           "price": 16.7
         },
         {
+          "date": "2026-05-25",
+          "price": 16.59
+        },
+        {
           "date": "2026-05-26",
           "price": 17.01
         },
@@ -61613,6 +61625,10 @@ const MACRO_DATA = {
           "price": 14.53
         },
         {
+          "date": "2026-09-07",
+          "price": 15.3
+        },
+        {
           "date": "2026-09-08",
           "price": 15.72
         },
@@ -61841,6 +61857,10 @@ const MACRO_DATA = {
           "price": 28.29
         },
         {
+          "date": "2026-11-26",
+          "price": 26.8
+        },
+        {
           "date": "2026-11-27",
           "price": 23.81
         },
@@ -61911,12 +61931,12 @@ const MACRO_DATA = {
     },
     "GOLD": {
       "symbol": "GC=F",
-      "current_price": 3675.1,
+      "current_price": 3677.9,
       "prev_day_price": 3734.6,
-      "abs_change": -59.5,
-      "pct_change": -1.59,
-      "month_abs_change": -66.8,
-      "month_pct_change": -1.79,
+      "abs_change": -56.7,
+      "pct_change": -1.52,
+      "month_abs_change": -64.0,
+      "month_pct_change": -1.71,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -66948,7 +66968,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-18",
-          "price": 3675.1
+          "price": 3677.9
         }
       ],
       "name": "Gold (Comex)",
@@ -66957,12 +66977,12 @@ const MACRO_DATA = {
     },
     "BRENT_OIL": {
       "symbol": "BZ=F",
-      "current_price": 88.23,
+      "current_price": 87.8,
       "prev_day_price": 89.66,
-      "abs_change": -1.43,
-      "pct_change": -1.59,
-      "month_abs_change": -3.72,
-      "month_pct_change": -4.05,
+      "abs_change": -1.86,
+      "pct_change": -2.07,
+      "month_abs_change": -4.15,
+      "month_pct_change": -4.51,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -71994,7 +72014,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-18",
-          "price": 88.23
+          "price": 90.02
         }
       ],
       "name": "Brent Crude Oil",
@@ -72003,12 +72023,12 @@ const MACRO_DATA = {
     },
     "WTI_OIL": {
       "symbol": "CL=F",
-      "current_price": 81.05,
+      "current_price": 80.69,
       "prev_day_price": 81.51,
-      "abs_change": -0.46,
-      "pct_change": -0.56,
-      "month_abs_change": -2.21,
-      "month_pct_change": -2.65,
+      "abs_change": -0.82,
+      "pct_change": -1.01,
+      "month_abs_change": -2.57,
+      "month_pct_change": -3.09,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -77036,7 +77056,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-18",
-          "price": 81.05
+          "price": 81.25
         }
       ],
       "name": "WTI Crude Oil",
