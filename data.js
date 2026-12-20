@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-19 19:47:19 UTC",
-    "display_time_ist": "20 Dec 2026, 01:17 AM",
-    "display_time_et": "19 Dec 2026, 02:47 PM",
-    "display_time": "20 Dec 2026, 01:17 AM",
+    "generated_at_utc": "2026-12-20 04:51:09 UTC",
+    "display_time_ist": "20 Dec 2026, 10:21 AM",
+    "display_time_et": "19 Dec 2026, 11:51 PM",
+    "display_time": "20 Dec 2026, 10:21 AM",
     "status": "success"
   },
   "treasury": {
@@ -31417,7 +31417,7 @@ const MACRO_DATA = {
           "price": 92.295
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "price": 92.31
         }
       ],
