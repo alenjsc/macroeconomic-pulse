@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-20 14:26:52 UTC",
-    "display_time_ist": "20 Dec 2026, 07:56 PM",
-    "display_time_et": "20 Dec 2026, 09:26 AM",
-    "display_time": "20 Dec 2026, 07:56 PM",
+    "generated_at_utc": "2026-12-20 19:58:51 UTC",
+    "display_time_ist": "21 Dec 2026, 01:28 AM",
+    "display_time_et": "20 Dec 2026, 02:58 PM",
+    "display_time": "21 Dec 2026, 01:28 AM",
     "status": "success"
   },
   "treasury": {
@@ -26209,12 +26209,12 @@ const MACRO_DATA = {
     },
     "USD_INR": {
       "symbol": "USDINR=X",
-      "current_price": 92.31,
+      "current_price": 92.295,
       "prev_day_price": 92.295,
-      "abs_change": 0.015,
-      "pct_change": 0.02,
-      "month_abs_change": -0.985,
-      "month_pct_change": -1.06,
+      "abs_change": 0.0,
+      "pct_change": 0.0,
+      "month_abs_change": -1.0,
+      "month_pct_change": -1.07,
       "timeseries": [
         {
           "date": "2021-12-20",
@@ -31418,7 +31418,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-20",
-          "price": 92.31
+          "price": 92.295
         }
       ],
       "name": "USD / INR",
