@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-25 21:17:03 UTC",
-    "display_time_ist": "26 Dec 2026, 02:47 AM",
-    "display_time_et": "25 Dec 2026, 04:17 PM",
-    "display_time": "26 Dec 2026, 02:47 AM",
+    "generated_at_utc": "2026-12-26 05:44:09 UTC",
+    "display_time_ist": "26 Dec 2026, 11:14 AM",
+    "display_time_et": "26 Dec 2026, 12:44 AM",
+    "display_time": "26 Dec 2026, 11:14 AM",
     "status": "success"
   },
   "treasury": {
@@ -21060,11 +21060,11 @@ const MACRO_DATA = {
     "USD_JPY": {
       "symbol": "JPY=X",
       "current_price": 161.8,
-      "prev_day_price": 161.809,
-      "abs_change": -0.009,
-      "pct_change": -0.01,
-      "month_abs_change": 2.585,
-      "month_pct_change": 1.62,
+      "prev_day_price": 161.609,
+      "abs_change": 0.191,
+      "pct_change": 0.12,
+      "month_abs_change": 2.538,
+      "month_pct_change": 1.59,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -26261,10 +26261,6 @@ const MACRO_DATA = {
         {
           "date": "2026-12-24",
           "price": 161.809
-        },
-        {
-          "date": "2026-12-25",
-          "price": 161.8
         }
       ],
       "name": "USD / JPY",
@@ -31477,7 +31473,7 @@ const MACRO_DATA = {
           "price": 92.849
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "price": 92.93
         }
       ],
@@ -31487,12 +31483,12 @@ const MACRO_DATA = {
     },
     "EUR_USD": {
       "symbol": "EURUSD=X",
-      "current_price": 1.072,
-      "prev_day_price": 1.067,
-      "abs_change": 0.005,
-      "pct_change": 0.43,
-      "month_abs_change": -0.025,
-      "month_pct_change": -2.32,
+      "current_price": 1.07,
+      "prev_day_price": 1.07,
+      "abs_change": 0.0,
+      "pct_change": 0.04,
+      "month_abs_change": -0.026,
+      "month_pct_change": -2.34,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -36689,10 +36685,6 @@ const MACRO_DATA = {
         {
           "date": "2026-12-24",
           "price": 1.067
-        },
-        {
-          "date": "2026-12-25",
-          "price": 1.072
         }
       ],
       "name": "EUR / USD",
@@ -36701,12 +36693,12 @@ const MACRO_DATA = {
     },
     "GBP_USD": {
       "symbol": "GBPUSD=X",
-      "current_price": 1.279,
-      "prev_day_price": 1.275,
-      "abs_change": 0.004,
-      "pct_change": 0.33,
-      "month_abs_change": -0.032,
-      "month_pct_change": -2.43,
+      "current_price": 1.28,
+      "prev_day_price": 1.28,
+      "abs_change": -0.0,
+      "pct_change": -0.03,
+      "month_abs_change": -0.031,
+      "month_pct_change": -2.4,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -41903,10 +41895,6 @@ const MACRO_DATA = {
         {
           "date": "2026-12-24",
           "price": 1.275
-        },
-        {
-          "date": "2026-12-25",
-          "price": 1.279
         }
       ],
       "name": "GBP / USD",
