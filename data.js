@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-26 14:51:58 UTC",
-    "display_time_ist": "26 Dec 2026, 08:21 PM",
-    "display_time_et": "26 Dec 2026, 09:51 AM",
-    "display_time": "26 Dec 2026, 08:21 PM",
+    "generated_at_utc": "2026-12-26 20:05:30 UTC",
+    "display_time_ist": "27 Dec 2026, 01:35 AM",
+    "display_time_et": "26 Dec 2026, 03:05 PM",
+    "display_time": "27 Dec 2026, 01:35 AM",
     "status": "success"
   },
   "treasury": {
