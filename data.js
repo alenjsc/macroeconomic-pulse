@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-27 15:16:39 UTC",
-    "display_time_ist": "27 Dec 2026, 08:46 PM",
-    "display_time_et": "27 Dec 2026, 10:16 AM",
-    "display_time": "27 Dec 2026, 08:46 PM",
+    "generated_at_utc": "2026-12-27 20:37:10 UTC",
+    "display_time_ist": "28 Dec 2026, 02:07 AM",
+    "display_time_et": "27 Dec 2026, 03:37 PM",
+    "display_time": "28 Dec 2026, 02:07 AM",
     "status": "success"
   },
   "treasury": {
@@ -31484,11 +31484,11 @@ const MACRO_DATA = {
     "EUR_USD": {
       "symbol": "EURUSD=X",
       "current_price": 1.07,
-      "prev_day_price": 1.07,
-      "abs_change": 0.0,
-      "pct_change": 0.04,
-      "month_abs_change": -0.026,
-      "month_pct_change": -2.34,
+      "prev_day_price": 1.067,
+      "abs_change": 0.003,
+      "pct_change": 0.24,
+      "month_abs_change": -0.027,
+      "month_pct_change": -2.5,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -36685,6 +36685,10 @@ const MACRO_DATA = {
         {
           "date": "2026-12-24",
           "price": 1.067
+        },
+        {
+          "date": "2026-12-27",
+          "price": 1.07
         }
       ],
       "name": "EUR / USD",
