@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-26 20:05:30 UTC",
-    "display_time_ist": "27 Dec 2026, 01:35 AM",
-    "display_time_et": "26 Dec 2026, 03:05 PM",
-    "display_time": "27 Dec 2026, 01:35 AM",
+    "generated_at_utc": "2026-12-27 05:34:47 UTC",
+    "display_time_ist": "27 Dec 2026, 11:04 AM",
+    "display_time_et": "27 Dec 2026, 12:34 AM",
+    "display_time": "27 Dec 2026, 11:04 AM",
     "status": "success"
   },
   "treasury": {
@@ -31473,7 +31473,7 @@ const MACRO_DATA = {
           "price": 92.849
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "price": 92.93
         }
       ],
@@ -36694,9 +36694,9 @@ const MACRO_DATA = {
     "GBP_USD": {
       "symbol": "GBPUSD=X",
       "current_price": 1.28,
-      "prev_day_price": 1.28,
-      "abs_change": -0.0,
-      "pct_change": -0.03,
+      "prev_day_price": 1.275,
+      "abs_change": 0.005,
+      "pct_change": 0.36,
       "month_abs_change": -0.031,
       "month_pct_change": -2.4,
       "timeseries": [
@@ -41895,6 +41895,10 @@ const MACRO_DATA = {
         {
           "date": "2026-12-24",
           "price": 1.275
+        },
+        {
+          "date": "2026-12-27",
+          "price": 1.28
         }
       ],
       "name": "GBP / USD",
@@ -67017,12 +67021,12 @@ const MACRO_DATA = {
     },
     "BRENT_OIL": {
       "symbol": "BZ=F",
-      "current_price": 88.22,
+      "current_price": 87.94,
       "prev_day_price": 90.65,
-      "abs_change": -2.43,
-      "pct_change": -2.68,
-      "month_abs_change": -3.18,
-      "month_pct_change": -3.48,
+      "abs_change": -2.71,
+      "pct_change": -2.99,
+      "month_abs_change": -3.46,
+      "month_pct_change": -3.79,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -72054,7 +72058,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-24",
-          "price": 90.8
+          "price": 87.94
         }
       ],
       "name": "Brent Crude Oil",
@@ -72063,12 +72067,12 @@ const MACRO_DATA = {
     },
     "WTI_OIL": {
       "symbol": "CL=F",
-      "current_price": 80.93,
+      "current_price": 80.63,
       "prev_day_price": 81.29,
-      "abs_change": -0.36,
-      "pct_change": -0.44,
-      "month_abs_change": -1.12,
-      "month_pct_change": -1.37,
+      "abs_change": -0.66,
+      "pct_change": -0.81,
+      "month_abs_change": -1.42,
+      "month_pct_change": -1.73,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -77096,7 +77100,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-24",
-          "price": 80.93
+          "price": 80.63
         }
       ],
       "name": "WTI Crude Oil",
