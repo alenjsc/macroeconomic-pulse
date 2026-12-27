@@ -1,10 +1,10 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-27 05:34:47 UTC",
-    "display_time_ist": "27 Dec 2026, 11:04 AM",
-    "display_time_et": "27 Dec 2026, 12:34 AM",
-    "display_time": "27 Dec 2026, 11:04 AM",
+    "generated_at_utc": "2026-12-27 15:16:39 UTC",
+    "display_time_ist": "27 Dec 2026, 08:46 PM",
+    "display_time_et": "27 Dec 2026, 10:16 AM",
+    "display_time": "27 Dec 2026, 08:46 PM",
     "status": "success"
   },
   "treasury": {
@@ -61975,12 +61975,12 @@ const MACRO_DATA = {
     },
     "GOLD": {
       "symbol": "GC=F",
-      "current_price": 3646.7,
+      "current_price": 3651.5,
       "prev_day_price": 3618.6,
-      "abs_change": 28.1,
-      "pct_change": 0.78,
-      "month_abs_change": 84.8,
-      "month_pct_change": 2.38,
+      "abs_change": 32.9,
+      "pct_change": 0.91,
+      "month_abs_change": 89.6,
+      "month_pct_change": 2.52,
       "timeseries": [
         {
           "date": "2021-12-27",
@@ -67012,7 +67012,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-24",
-          "price": 3646.7
+          "price": 3651.5
         }
       ],
       "name": "Gold (Comex)",
