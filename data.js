@@ -1,144 +1,144 @@
 /* AUTO-GENERATED MACROECONOMIC DATA FILE - DO NOT EDIT DIRECTLY */
 const MACRO_DATA = {
   "meta": {
-    "generated_at_utc": "2026-12-30 16:15:14 UTC",
-    "display_time_ist": "30 Dec 2026, 09:45 PM",
-    "display_time_et": "30 Dec 2026, 11:15 AM",
-    "display_time": "30 Dec 2026, 09:45 PM",
+    "generated_at_utc": "2026-12-30 22:01:17 UTC",
+    "display_time_ist": "31 Dec 2026, 03:31 AM",
+    "display_time_et": "30 Dec 2026, 05:01 PM",
+    "display_time": "31 Dec 2026, 03:31 AM",
     "status": "success"
   },
   "treasury": {
-    "latest_date": "2026-12-29",
-    "current_2y": 4.85,
-    "delta_2y": 0.0,
-    "current_10y": 5.07,
-    "delta_10y": 0.03,
-    "current_30y": 5.46,
-    "delta_30y": 0.02,
-    "current_spread_10_2": 0.22,
-    "delta_spread_10_2": 0.03,
+    "latest_date": "2026-12-30",
+    "current_2y": 4.83,
+    "delta_2y": -0.02,
+    "current_10y": 5.06,
+    "delta_10y": -0.01,
+    "current_30y": 5.47,
+    "delta_30y": 0.01,
+    "current_spread_10_2": 0.23,
+    "delta_spread_10_2": 0.01,
     "is_inverted": false,
     "current_curve": [
       {
         "tenor": "1M",
-        "rate": 4.34
+        "rate": 4.33
       },
       {
         "tenor": "2M",
-        "rate": 4.45
+        "rate": 4.44
       },
       {
         "tenor": "3M",
-        "rate": 4.47
+        "rate": 4.46
       },
       {
         "tenor": "4M",
-        "rate": 4.57
+        "rate": 4.55
       },
       {
         "tenor": "6M",
-        "rate": 4.63
+        "rate": 4.62
       },
       {
         "tenor": "1Y",
-        "rate": 4.75
+        "rate": 4.74
       },
       {
         "tenor": "2Y",
-        "rate": 4.85
+        "rate": 4.83
       },
       {
         "tenor": "3Y",
-        "rate": 4.86
+        "rate": 4.84
       },
       {
         "tenor": "5Y",
-        "rate": 4.89
+        "rate": 4.87
       },
       {
         "tenor": "7Y",
-        "rate": 4.97
+        "rate": 4.95
       },
       {
         "tenor": "10Y",
-        "rate": 5.07
+        "rate": 5.06
       },
       {
         "tenor": "20Y",
-        "rate": 5.49
+        "rate": 5.5
       },
       {
         "tenor": "30Y",
-        "rate": 5.46
+        "rate": 5.47
       }
     ],
     "curve_1m_ago": [
       {
         "tenor": "1M",
-        "rate": 4.27
+        "rate": 4.28
       },
       {
         "tenor": "2M",
-        "rate": 4.3
+        "rate": 4.31
       },
       {
         "tenor": "3M",
-        "rate": 4.35
+        "rate": 4.32
       },
       {
         "tenor": "4M",
-        "rate": 4.38
+        "rate": 4.4
       },
       {
         "tenor": "6M",
-        "rate": 4.46
+        "rate": 4.5
       },
       {
         "tenor": "1Y",
-        "rate": 4.61
+        "rate": 4.64
       },
       {
         "tenor": "2Y",
-        "rate": 4.69
-      },
-      {
-        "tenor": "3Y",
-        "rate": 4.72
-      },
-      {
-        "tenor": "5Y",
         "rate": 4.74
       },
       {
+        "tenor": "3Y",
+        "rate": 4.74
+      },
+      {
+        "tenor": "5Y",
+        "rate": 4.76
+      },
+      {
         "tenor": "7Y",
-        "rate": 4.82
+        "rate": 4.83
       },
       {
         "tenor": "10Y",
-        "rate": 4.94
+        "rate": 4.93
       },
       {
         "tenor": "20Y",
-        "rate": 5.36
+        "rate": 5.35
       },
       {
         "tenor": "30Y",
-        "rate": 5.33
+        "rate": 5.31
       }
     ],
-    "date_1m_ago": "2026-11-27",
+    "date_1m_ago": "2026-11-30",
     "curve_1y_ago": [
       {
         "tenor": "1M",
-        "rate": 3.7
+        "rate": 3.69
       },
       {
         "tenor": "2M",
-        "rate": 3.72
+        "rate": 3.7
       },
       {
         "tenor": "3M",
-        "rate": 3.64
+        "rate": 3.68
       },
       {
         "tenor": "4M",
@@ -146,42 +146,42 @@ const MACRO_DATA = {
       },
       {
         "tenor": "6M",
-        "rate": 3.58
+        "rate": 3.59
       },
       {
         "tenor": "1Y",
-        "rate": 3.49
+        "rate": 3.48
       },
       {
         "tenor": "2Y",
-        "rate": 3.46
+        "rate": 3.45
       },
       {
         "tenor": "3Y",
-        "rate": 3.54
+        "rate": 3.51
       },
       {
         "tenor": "5Y",
-        "rate": 3.68
+        "rate": 3.67
       },
       {
         "tenor": "7Y",
-        "rate": 3.89
+        "rate": 3.88
       },
       {
         "tenor": "10Y",
-        "rate": 4.14
+        "rate": 4.12
       },
       {
         "tenor": "20Y",
-        "rate": 4.76
+        "rate": 4.75
       },
       {
         "tenor": "30Y",
-        "rate": 4.81
+        "rate": 4.8
       }
     ],
-    "date_1y_ago": "2025-12-26",
+    "date_1y_ago": "2025-12-29",
     "history": [
       {
         "date": "2022-01-03",
@@ -10149,6 +10149,14 @@ const MACRO_DATA = {
         "yield_10y": 5.07,
         "yield_30y": 5.46,
         "spread_10_2": 0.22,
+        "spread_10_3m": 0.6
+      },
+      {
+        "date": "2026-12-30",
+        "yield_2y": 4.83,
+        "yield_10y": 5.06,
+        "yield_30y": 5.47,
+        "spread_10_2": 0.23,
         "spread_10_3m": 0.6
       }
     ]
@@ -20127,6 +20135,14 @@ const MACRO_DATA = {
         "yield_30y": 7.61,
         "spread_10_2": 0.6,
         "repo_rate": 5.5
+      },
+      {
+        "date": "2026-12-30",
+        "yield_2y": 6.48,
+        "yield_10y": 7.08,
+        "yield_30y": 7.61,
+        "spread_10_2": 0.6,
+        "repo_rate": 6.0
       }
     ]
   },
@@ -21091,12 +21107,12 @@ const MACRO_DATA = {
   "markets": {
     "USD_JPY": {
       "symbol": "JPY=X",
-      "current_price": 162.35,
+      "current_price": 162.274,
       "prev_day_price": 162.583,
-      "abs_change": -0.233,
-      "pct_change": -0.14,
-      "month_abs_change": 2.789,
-      "month_pct_change": 1.75,
+      "abs_change": -0.309,
+      "pct_change": -0.19,
+      "month_abs_change": 2.713,
+      "month_pct_change": 1.7,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -26292,7 +26308,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 162.35
+          "price": 162.274
         }
       ],
       "name": "USD / JPY",
@@ -31511,12 +31527,12 @@ const MACRO_DATA = {
     },
     "EUR_USD": {
       "symbol": "EURUSD=X",
-      "current_price": 1.061,
+      "current_price": 1.06,
       "prev_day_price": 1.068,
-      "abs_change": -0.007,
-      "pct_change": -0.66,
-      "month_abs_change": -0.032,
-      "month_pct_change": -2.93,
+      "abs_change": -0.008,
+      "pct_change": -0.8,
+      "month_abs_change": -0.033,
+      "month_pct_change": -3.06,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -36712,7 +36728,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 1.061
+          "price": 1.06
         }
       ],
       "name": "EUR / USD",
@@ -36721,12 +36737,12 @@ const MACRO_DATA = {
     },
     "GBP_USD": {
       "symbol": "GBPUSD=X",
-      "current_price": 1.272,
+      "current_price": 1.271,
       "prev_day_price": 1.278,
-      "abs_change": -0.006,
-      "pct_change": -0.5,
-      "month_abs_change": -0.038,
-      "month_pct_change": -2.93,
+      "abs_change": -0.007,
+      "pct_change": -0.54,
+      "month_abs_change": -0.039,
+      "month_pct_change": -2.97,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -41922,7 +41938,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 1.272
+          "price": 1.271
         }
       ],
       "name": "GBP / USD",
@@ -41931,17 +41947,13 @@ const MACRO_DATA = {
     },
     "SP500": {
       "symbol": "^GSPC",
-      "current_price": 7354.13,
+      "current_price": 7331.44,
       "prev_day_price": 7393.4,
-      "abs_change": -39.27,
-      "pct_change": -0.53,
-      "month_abs_change": 9.4,
-      "month_pct_change": 0.13,
+      "abs_change": -61.96,
+      "pct_change": -0.84,
+      "month_abs_change": -13.29,
+      "month_pct_change": -0.18,
       "timeseries": [
-        {
-          "date": "2021-12-30",
-          "price": 4778.73
-        },
         {
           "date": "2021-12-31",
           "price": 4766.18
@@ -46956,7 +46968,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 7354.13
+          "price": 7331.44
         }
       ],
       "name": "S&P 500",
@@ -46965,17 +46977,13 @@ const MACRO_DATA = {
     },
     "NASDAQ100": {
       "symbol": "^NDX",
-      "current_price": 27620.486,
+      "current_price": 27555.184,
       "prev_day_price": 27755.77,
-      "abs_change": -135.284,
-      "pct_change": -0.49,
-      "month_abs_change": 555.056,
-      "month_pct_change": 2.05,
+      "abs_change": -200.586,
+      "pct_change": -0.72,
+      "month_abs_change": 489.754,
+      "month_pct_change": 1.81,
       "timeseries": [
-        {
-          "date": "2021-12-30",
-          "price": 16429.1
-        },
         {
           "date": "2021-12-31",
           "price": 16320.08
@@ -51990,7 +51998,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 27620.486
+          "price": 27555.184
         }
       ],
       "name": "Nasdaq 100",
@@ -52000,11 +52008,11 @@ const MACRO_DATA = {
     "NIFTY50": {
       "symbol": "^NSEI",
       "current_price": 25078.65,
-      "prev_day_price": 25274.85,
-      "abs_change": -196.2,
-      "pct_change": -0.78,
-      "month_abs_change": -1071.901,
-      "month_pct_change": -4.1,
+      "prev_day_price": 25390.65,
+      "abs_change": -312.0,
+      "pct_change": -1.23,
+      "month_abs_change": -528.549,
+      "month_pct_change": -2.06,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -56937,10 +56945,6 @@ const MACRO_DATA = {
         {
           "date": "2026-12-29",
           "price": 25274.85
-        },
-        {
-          "date": "2026-12-30",
-          "price": 25078.65
         }
       ],
       "name": "Nifty 50",
@@ -56949,12 +56953,12 @@ const MACRO_DATA = {
     },
     "VIX": {
       "symbol": "^VIX",
-      "current_price": 16.01,
+      "current_price": 16.82,
       "prev_day_price": 15.55,
-      "abs_change": 0.46,
-      "pct_change": 2.96,
-      "month_abs_change": -5.95,
-      "month_pct_change": -27.09,
+      "abs_change": 1.27,
+      "pct_change": 8.17,
+      "month_abs_change": -5.14,
+      "month_pct_change": -23.41,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -61986,7 +61990,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 16.01
+          "price": 16.82
         }
       ],
       "name": "CBOE Volatility Index (VIX)",
@@ -61995,12 +61999,12 @@ const MACRO_DATA = {
     },
     "GOLD": {
       "symbol": "GC=F",
-      "current_price": 3566.4,
+      "current_price": 3532.4,
       "prev_day_price": 3564.2,
-      "abs_change": 2.2,
-      "pct_change": 0.06,
-      "month_abs_change": -99.4,
-      "month_pct_change": -2.71,
+      "abs_change": -31.8,
+      "pct_change": -0.89,
+      "month_abs_change": -133.4,
+      "month_pct_change": -3.64,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -67032,7 +67036,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 3566.4
+          "price": 3532.4
         }
       ],
       "name": "Gold (Comex)",
@@ -67041,12 +67045,12 @@ const MACRO_DATA = {
     },
     "BRENT_OIL": {
       "symbol": "BZ=F",
-      "current_price": 84.88,
+      "current_price": 85.1,
       "prev_day_price": 89.37,
-      "abs_change": -4.49,
-      "pct_change": -5.02,
-      "month_abs_change": -10.78,
-      "month_pct_change": -11.27,
+      "abs_change": -4.27,
+      "pct_change": -4.78,
+      "month_abs_change": -10.56,
+      "month_pct_change": -11.04,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -72078,7 +72082,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 84.88
+          "price": 85.1
         }
       ],
       "name": "Brent Crude Oil",
@@ -72087,12 +72091,12 @@ const MACRO_DATA = {
     },
     "WTI_OIL": {
       "symbol": "CL=F",
-      "current_price": 76.82,
+      "current_price": 77.07,
       "prev_day_price": 78.93,
-      "abs_change": -2.11,
-      "pct_change": -2.67,
-      "month_abs_change": -5.58,
-      "month_pct_change": -6.77,
+      "abs_change": -1.86,
+      "pct_change": -2.36,
+      "month_abs_change": -5.33,
+      "month_pct_change": -6.47,
       "timeseries": [
         {
           "date": "2021-12-30",
@@ -77120,7 +77124,7 @@ const MACRO_DATA = {
         },
         {
           "date": "2026-12-30",
-          "price": 76.82
+          "price": 77.07
         }
       ],
       "name": "WTI Crude Oil",
