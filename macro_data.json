@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-31 16:20:11 UTC",
-    "display_time_ist": "31 Dec 2026, 09:50 PM",
-    "display_time_et": "31 Dec 2026, 11:20 AM",
-    "display_time": "31 Dec 2026, 09:50 PM",
+    "generated_at_utc": "2027-01-01 06:41:59 UTC",
+    "display_time_ist": "01 Jan 2027, 12:11 PM",
+    "display_time_et": "01 Jan 2027, 01:41 AM",
+    "display_time": "01 Jan 2027, 12:11 PM",
     "status": "success"
   },
   "treasury": {
-    "latest_date": "2026-12-30",
-    "current_2y": 4.83,
-    "delta_2y": -0.02,
-    "current_10y": 5.06,
-    "delta_10y": -0.01,
-    "current_30y": 5.47,
-    "delta_30y": 0.01,
+    "latest_date": "2026-12-31",
+    "current_2y": 4.98,
+    "delta_2y": 0.15,
+    "current_10y": 5.21,
+    "delta_10y": 0.15,
+    "current_30y": 5.59,
+    "delta_30y": 0.12,
     "current_spread_10_2": 0.23,
-    "delta_spread_10_2": 0.01,
+    "delta_spread_10_2": 0.0,
     "is_inverted": false,
     "current_curve": [
       {
         "tenor": "1M",
-        "rate": 4.33
+        "rate": 4.37
       },
       {
         "tenor": "2M",
-        "rate": 4.44
+        "rate": 4.41
       },
       {
         "tenor": "3M",
@@ -32,53 +32,53 @@
       },
       {
         "tenor": "4M",
-        "rate": 4.55
+        "rate": 4.56
       },
       {
         "tenor": "6M",
-        "rate": 4.62
+        "rate": 4.66
       },
       {
         "tenor": "1Y",
-        "rate": 4.74
+        "rate": 4.82
       },
       {
         "tenor": "2Y",
-        "rate": 4.83
+        "rate": 4.98
       },
       {
         "tenor": "3Y",
-        "rate": 4.84
+        "rate": 5.0
       },
       {
         "tenor": "5Y",
-        "rate": 4.87
+        "rate": 5.04
       },
       {
         "tenor": "7Y",
-        "rate": 4.95
+        "rate": 5.12
       },
       {
         "tenor": "10Y",
-        "rate": 5.06
+        "rate": 5.21
       },
       {
         "tenor": "20Y",
-        "rate": 5.5
+        "rate": 5.62
       },
       {
         "tenor": "30Y",
-        "rate": 5.47
+        "rate": 5.59
       }
     ],
     "curve_1m_ago": [
       {
         "tenor": "1M",
-        "rate": 4.28
+        "rate": 4.3
       },
       {
         "tenor": "2M",
-        "rate": 4.31
+        "rate": 4.3
       },
       {
         "tenor": "3M",
@@ -86,62 +86,62 @@
       },
       {
         "tenor": "4M",
-        "rate": 4.4
+        "rate": 4.41
       },
       {
         "tenor": "6M",
-        "rate": 4.5
+        "rate": 4.52
       },
       {
         "tenor": "1Y",
-        "rate": 4.64
+        "rate": 4.69
       },
       {
         "tenor": "2Y",
-        "rate": 4.74
+        "rate": 4.84
       },
       {
         "tenor": "3Y",
-        "rate": 4.74
+        "rate": 4.85
       },
       {
         "tenor": "5Y",
-        "rate": 4.76
+        "rate": 4.89
       },
       {
         "tenor": "7Y",
-        "rate": 4.83
+        "rate": 4.96
       },
       {
         "tenor": "10Y",
-        "rate": 4.93
+        "rate": 5.06
       },
       {
         "tenor": "20Y",
-        "rate": 5.35
+        "rate": 5.46
       },
       {
         "tenor": "30Y",
-        "rate": 5.31
+        "rate": 5.41
       }
     ],
-    "date_1m_ago": "2026-11-30",
+    "date_1m_ago": "2026-12-01",
     "curve_1y_ago": [
       {
         "tenor": "1M",
-        "rate": 3.69
+        "rate": 3.65
       },
       {
         "tenor": "2M",
-        "rate": 3.7
+        "rate": 3.65
       },
       {
         "tenor": "3M",
-        "rate": 3.68
+        "rate": 3.65
       },
       {
         "tenor": "4M",
-        "rate": 3.66
+        "rate": 3.63
       },
       {
         "tenor": "6M",
@@ -149,7 +149,7 @@
       },
       {
         "tenor": "1Y",
-        "rate": 3.48
+        "rate": 3.47
       },
       {
         "tenor": "2Y",
@@ -157,2023 +157,31 @@
       },
       {
         "tenor": "3Y",
-        "rate": 3.51
+        "rate": 3.5
       },
       {
         "tenor": "5Y",
-        "rate": 3.67
+        "rate": 3.68
       },
       {
         "tenor": "7Y",
-        "rate": 3.88
+        "rate": 3.89
       },
       {
         "tenor": "10Y",
-        "rate": 4.12
+        "rate": 4.14
       },
       {
         "tenor": "20Y",
-        "rate": 4.75
+        "rate": 4.76
       },
       {
         "tenor": "30Y",
-        "rate": 4.8
+        "rate": 4.81
       }
     ],
-    "date_1y_ago": "2025-12-29",
+    "date_1y_ago": "2025-12-30",
     "history": [
-      {
-        "date": "2022-01-03",
-        "yield_2y": 0.78,
-        "yield_10y": 1.63,
-        "yield_30y": 2.01,
-        "spread_10_2": 0.85,
-        "spread_10_3m": 1.55
-      },
-      {
-        "date": "2022-01-04",
-        "yield_2y": 0.77,
-        "yield_10y": 1.66,
-        "yield_30y": 2.07,
-        "spread_10_2": 0.89,
-        "spread_10_3m": 1.58
-      },
-      {
-        "date": "2022-01-05",
-        "yield_2y": 0.83,
-        "yield_10y": 1.71,
-        "yield_30y": 2.09,
-        "spread_10_2": 0.88,
-        "spread_10_3m": 1.62
-      },
-      {
-        "date": "2022-01-06",
-        "yield_2y": 0.88,
-        "yield_10y": 1.73,
-        "yield_30y": 2.09,
-        "spread_10_2": 0.85,
-        "spread_10_3m": 1.63
-      },
-      {
-        "date": "2022-01-07",
-        "yield_2y": 0.87,
-        "yield_10y": 1.76,
-        "yield_30y": 2.11,
-        "spread_10_2": 0.89,
-        "spread_10_3m": 1.66
-      },
-      {
-        "date": "2022-01-10",
-        "yield_2y": 0.92,
-        "yield_10y": 1.78,
-        "yield_30y": 2.11,
-        "spread_10_2": 0.86,
-        "spread_10_3m": 1.65
-      },
-      {
-        "date": "2022-01-11",
-        "yield_2y": 0.9,
-        "yield_10y": 1.75,
-        "yield_30y": 2.08,
-        "spread_10_2": 0.85,
-        "spread_10_3m": 1.64
-      },
-      {
-        "date": "2022-01-12",
-        "yield_2y": 0.92,
-        "yield_10y": 1.74,
-        "yield_30y": 2.08,
-        "spread_10_2": 0.82,
-        "spread_10_3m": 1.62
-      },
-      {
-        "date": "2022-01-13",
-        "yield_2y": 0.91,
-        "yield_10y": 1.7,
-        "yield_30y": 2.05,
-        "spread_10_2": 0.79,
-        "spread_10_3m": 1.58
-      },
-      {
-        "date": "2022-01-14",
-        "yield_2y": 0.99,
-        "yield_10y": 1.78,
-        "yield_30y": 2.12,
-        "spread_10_2": 0.79,
-        "spread_10_3m": 1.65
-      },
-      {
-        "date": "2022-01-18",
-        "yield_2y": 1.06,
-        "yield_10y": 1.87,
-        "yield_30y": 2.18,
-        "spread_10_2": 0.81,
-        "spread_10_3m": 1.71
-      },
-      {
-        "date": "2022-01-19",
-        "yield_2y": 1.04,
-        "yield_10y": 1.83,
-        "yield_30y": 2.14,
-        "spread_10_2": 0.79,
-        "spread_10_3m": 1.66
-      },
-      {
-        "date": "2022-01-20",
-        "yield_2y": 1.08,
-        "yield_10y": 1.83,
-        "yield_30y": 2.14,
-        "spread_10_2": 0.75,
-        "spread_10_3m": 1.66
-      },
-      {
-        "date": "2022-01-21",
-        "yield_2y": 1.01,
-        "yield_10y": 1.75,
-        "yield_30y": 2.07,
-        "spread_10_2": 0.74,
-        "spread_10_3m": 1.58
-      },
-      {
-        "date": "2022-01-24",
-        "yield_2y": 0.99,
-        "yield_10y": 1.75,
-        "yield_30y": 2.1,
-        "spread_10_2": 0.76,
-        "spread_10_3m": 1.56
-      },
-      {
-        "date": "2022-01-25",
-        "yield_2y": 1.02,
-        "yield_10y": 1.78,
-        "yield_30y": 2.12,
-        "spread_10_2": 0.76,
-        "spread_10_3m": 1.59
-      },
-      {
-        "date": "2022-01-26",
-        "yield_2y": 1.13,
-        "yield_10y": 1.85,
-        "yield_30y": 2.16,
-        "spread_10_2": 0.72,
-        "spread_10_3m": 1.66
-      },
-      {
-        "date": "2022-01-27",
-        "yield_2y": 1.18,
-        "yield_10y": 1.81,
-        "yield_30y": 2.09,
-        "spread_10_2": 0.63,
-        "spread_10_3m": 1.61
-      },
-      {
-        "date": "2022-01-28",
-        "yield_2y": 1.15,
-        "yield_10y": 1.78,
-        "yield_30y": 2.07,
-        "spread_10_2": 0.63,
-        "spread_10_3m": 1.59
-      },
-      {
-        "date": "2022-01-31",
-        "yield_2y": 1.18,
-        "yield_10y": 1.79,
-        "yield_30y": 2.11,
-        "spread_10_2": 0.61,
-        "spread_10_3m": 1.57
-      },
-      {
-        "date": "2022-02-01",
-        "yield_2y": 1.18,
-        "yield_10y": 1.81,
-        "yield_30y": 2.12,
-        "spread_10_2": 0.63,
-        "spread_10_3m": 1.62
-      },
-      {
-        "date": "2022-02-02",
-        "yield_2y": 1.16,
-        "yield_10y": 1.78,
-        "yield_30y": 2.11,
-        "spread_10_2": 0.62,
-        "spread_10_3m": 1.59
-      },
-      {
-        "date": "2022-02-03",
-        "yield_2y": 1.19,
-        "yield_10y": 1.82,
-        "yield_30y": 2.14,
-        "spread_10_2": 0.63,
-        "spread_10_3m": 1.62
-      },
-      {
-        "date": "2022-02-04",
-        "yield_2y": 1.31,
-        "yield_10y": 1.93,
-        "yield_30y": 2.23,
-        "spread_10_2": 0.62,
-        "spread_10_3m": 1.7
-      },
-      {
-        "date": "2022-02-07",
-        "yield_2y": 1.3,
-        "yield_10y": 1.92,
-        "yield_30y": 2.22,
-        "spread_10_2": 0.62,
-        "spread_10_3m": 1.65
-      },
-      {
-        "date": "2022-02-08",
-        "yield_2y": 1.35,
-        "yield_10y": 1.96,
-        "yield_30y": 2.25,
-        "spread_10_2": 0.61,
-        "spread_10_3m": 1.71
-      },
-      {
-        "date": "2022-02-09",
-        "yield_2y": 1.36,
-        "yield_10y": 1.94,
-        "yield_30y": 2.25,
-        "spread_10_2": 0.58,
-        "spread_10_3m": 1.68
-      },
-      {
-        "date": "2022-02-10",
-        "yield_2y": 1.61,
-        "yield_10y": 2.03,
-        "yield_30y": 2.3,
-        "spread_10_2": 0.42,
-        "spread_10_3m": 1.63
-      },
-      {
-        "date": "2022-02-11",
-        "yield_2y": 1.5,
-        "yield_10y": 1.92,
-        "yield_30y": 2.24,
-        "spread_10_2": 0.42,
-        "spread_10_3m": 1.56
-      },
-      {
-        "date": "2022-02-14",
-        "yield_2y": 1.58,
-        "yield_10y": 1.98,
-        "yield_30y": 2.29,
-        "spread_10_2": 0.4,
-        "spread_10_3m": 1.55
-      },
-      {
-        "date": "2022-02-15",
-        "yield_2y": 1.58,
-        "yield_10y": 2.05,
-        "yield_30y": 2.37,
-        "spread_10_2": 0.47,
-        "spread_10_3m": 1.65
-      },
-      {
-        "date": "2022-02-16",
-        "yield_2y": 1.52,
-        "yield_10y": 2.03,
-        "yield_30y": 2.34,
-        "spread_10_2": 0.51,
-        "spread_10_3m": 1.65
-      },
-      {
-        "date": "2022-02-17",
-        "yield_2y": 1.49,
-        "yield_10y": 1.97,
-        "yield_30y": 2.31,
-        "spread_10_2": 0.48,
-        "spread_10_3m": 1.61
-      },
-      {
-        "date": "2022-02-18",
-        "yield_2y": 1.47,
-        "yield_10y": 1.92,
-        "yield_30y": 2.24,
-        "spread_10_2": 0.45,
-        "spread_10_3m": 1.57
-      },
-      {
-        "date": "2022-02-22",
-        "yield_2y": 1.56,
-        "yield_10y": 1.94,
-        "yield_30y": 2.24,
-        "spread_10_2": 0.38,
-        "spread_10_3m": 1.57
-      },
-      {
-        "date": "2022-02-23",
-        "yield_2y": 1.58,
-        "yield_10y": 1.99,
-        "yield_30y": 2.29,
-        "spread_10_2": 0.41,
-        "spread_10_3m": 1.65
-      },
-      {
-        "date": "2022-02-24",
-        "yield_2y": 1.54,
-        "yield_10y": 1.96,
-        "yield_30y": 2.28,
-        "spread_10_2": 0.42,
-        "spread_10_3m": 1.64
-      },
-      {
-        "date": "2022-02-25",
-        "yield_2y": 1.55,
-        "yield_10y": 1.97,
-        "yield_30y": 2.29,
-        "spread_10_2": 0.42,
-        "spread_10_3m": 1.64
-      },
-      {
-        "date": "2022-02-28",
-        "yield_2y": 1.44,
-        "yield_10y": 1.83,
-        "yield_30y": 2.17,
-        "spread_10_2": 0.39,
-        "spread_10_3m": 1.48
-      },
-      {
-        "date": "2022-03-01",
-        "yield_2y": 1.31,
-        "yield_10y": 1.72,
-        "yield_30y": 2.11,
-        "spread_10_2": 0.41,
-        "spread_10_3m": 1.4
-      },
-      {
-        "date": "2022-03-02",
-        "yield_2y": 1.5,
-        "yield_10y": 1.86,
-        "yield_30y": 2.24,
-        "spread_10_2": 0.36,
-        "spread_10_3m": 1.52
-      },
-      {
-        "date": "2022-03-03",
-        "yield_2y": 1.53,
-        "yield_10y": 1.86,
-        "yield_30y": 2.24,
-        "spread_10_2": 0.33,
-        "spread_10_3m": 1.48
-      },
-      {
-        "date": "2022-03-04",
-        "yield_2y": 1.5,
-        "yield_10y": 1.74,
-        "yield_30y": 2.16,
-        "spread_10_2": 0.24,
-        "spread_10_3m": 1.4
-      },
-      {
-        "date": "2022-03-07",
-        "yield_2y": 1.55,
-        "yield_10y": 1.78,
-        "yield_30y": 2.19,
-        "spread_10_2": 0.23,
-        "spread_10_3m": 1.4
-      },
-      {
-        "date": "2022-03-08",
-        "yield_2y": 1.63,
-        "yield_10y": 1.86,
-        "yield_30y": 2.24,
-        "spread_10_2": 0.23,
-        "spread_10_3m": 1.5
-      },
-      {
-        "date": "2022-03-09",
-        "yield_2y": 1.68,
-        "yield_10y": 1.94,
-        "yield_30y": 2.29,
-        "spread_10_2": 0.26,
-        "spread_10_3m": 1.56
-      },
-      {
-        "date": "2022-03-10",
-        "yield_2y": 1.72,
-        "yield_10y": 1.98,
-        "yield_30y": 2.38,
-        "spread_10_2": 0.26,
-        "spread_10_3m": 1.59
-      },
-      {
-        "date": "2022-03-11",
-        "yield_2y": 1.75,
-        "yield_10y": 2.0,
-        "yield_30y": 2.36,
-        "spread_10_2": 0.25,
-        "spread_10_3m": 1.6
-      },
-      {
-        "date": "2022-03-14",
-        "yield_2y": 1.87,
-        "yield_10y": 2.14,
-        "yield_30y": 2.47,
-        "spread_10_2": 0.27,
-        "spread_10_3m": 1.69
-      },
-      {
-        "date": "2022-03-15",
-        "yield_2y": 1.85,
-        "yield_10y": 2.15,
-        "yield_30y": 2.49,
-        "spread_10_2": 0.3,
-        "spread_10_3m": 1.69
-      },
-      {
-        "date": "2022-03-16",
-        "yield_2y": 1.95,
-        "yield_10y": 2.19,
-        "yield_30y": 2.46,
-        "spread_10_2": 0.24,
-        "spread_10_3m": 1.75
-      },
-      {
-        "date": "2022-03-17",
-        "yield_2y": 1.94,
-        "yield_10y": 2.2,
-        "yield_30y": 2.5,
-        "spread_10_2": 0.26,
-        "spread_10_3m": 1.8
-      },
-      {
-        "date": "2022-03-18",
-        "yield_2y": 1.97,
-        "yield_10y": 2.14,
-        "yield_30y": 2.42,
-        "spread_10_2": 0.17,
-        "spread_10_3m": 1.72
-      },
-      {
-        "date": "2022-03-21",
-        "yield_2y": 2.14,
-        "yield_10y": 2.32,
-        "yield_30y": 2.55,
-        "spread_10_2": 0.18,
-        "spread_10_3m": 1.78
-      },
-      {
-        "date": "2022-03-22",
-        "yield_2y": 2.18,
-        "yield_10y": 2.38,
-        "yield_30y": 2.6,
-        "spread_10_2": 0.2,
-        "spread_10_3m": 1.87
-      },
-      {
-        "date": "2022-03-23",
-        "yield_2y": 2.13,
-        "yield_10y": 2.32,
-        "yield_30y": 2.52,
-        "spread_10_2": 0.19,
-        "spread_10_3m": 1.82
-      },
-      {
-        "date": "2022-03-24",
-        "yield_2y": 2.13,
-        "yield_10y": 2.34,
-        "yield_30y": 2.51,
-        "spread_10_2": 0.21,
-        "spread_10_3m": 1.82
-      },
-      {
-        "date": "2022-03-25",
-        "yield_2y": 2.3,
-        "yield_10y": 2.48,
-        "yield_30y": 2.6,
-        "spread_10_2": 0.18,
-        "spread_10_3m": 1.93
-      },
-      {
-        "date": "2022-03-28",
-        "yield_2y": 2.35,
-        "yield_10y": 2.46,
-        "yield_30y": 2.57,
-        "spread_10_2": 0.11,
-        "spread_10_3m": 1.87
-      },
-      {
-        "date": "2022-03-29",
-        "yield_2y": 2.35,
-        "yield_10y": 2.41,
-        "yield_30y": 2.53,
-        "spread_10_2": 0.06,
-        "spread_10_3m": 1.86
-      },
-      {
-        "date": "2022-03-30",
-        "yield_2y": 2.31,
-        "yield_10y": 2.35,
-        "yield_30y": 2.48,
-        "spread_10_2": 0.04,
-        "spread_10_3m": 1.8
-      },
-      {
-        "date": "2022-03-31",
-        "yield_2y": 2.28,
-        "yield_10y": 2.32,
-        "yield_30y": 2.44,
-        "spread_10_2": 0.04,
-        "spread_10_3m": 1.8
-      },
-      {
-        "date": "2022-04-01",
-        "yield_2y": 2.44,
-        "yield_10y": 2.39,
-        "yield_30y": 2.44,
-        "spread_10_2": -0.05,
-        "spread_10_3m": 1.86
-      },
-      {
-        "date": "2022-04-04",
-        "yield_2y": 2.43,
-        "yield_10y": 2.42,
-        "yield_30y": 2.48,
-        "spread_10_2": -0.01,
-        "spread_10_3m": 1.76
-      },
-      {
-        "date": "2022-04-05",
-        "yield_2y": 2.51,
-        "yield_10y": 2.54,
-        "yield_30y": 2.57,
-        "spread_10_2": 0.03,
-        "spread_10_3m": 1.89
-      },
-      {
-        "date": "2022-04-06",
-        "yield_2y": 2.5,
-        "yield_10y": 2.61,
-        "yield_30y": 2.63,
-        "spread_10_2": 0.11,
-        "spread_10_3m": 1.94
-      },
-      {
-        "date": "2022-04-07",
-        "yield_2y": 2.47,
-        "yield_10y": 2.66,
-        "yield_30y": 2.69,
-        "spread_10_2": 0.19,
-        "spread_10_3m": 1.98
-      },
-      {
-        "date": "2022-04-08",
-        "yield_2y": 2.53,
-        "yield_10y": 2.72,
-        "yield_30y": 2.76,
-        "spread_10_2": 0.19,
-        "spread_10_3m": 2.02
-      },
-      {
-        "date": "2022-04-11",
-        "yield_2y": 2.5,
-        "yield_10y": 2.79,
-        "yield_30y": 2.84,
-        "spread_10_2": 0.29,
-        "spread_10_3m": 2.02
-      },
-      {
-        "date": "2022-04-12",
-        "yield_2y": 2.39,
-        "yield_10y": 2.72,
-        "yield_30y": 2.82,
-        "spread_10_2": 0.33,
-        "spread_10_3m": 1.98
-      },
-      {
-        "date": "2022-04-13",
-        "yield_2y": 2.37,
-        "yield_10y": 2.7,
-        "yield_30y": 2.81,
-        "spread_10_2": 0.33,
-        "spread_10_3m": 1.95
-      },
-      {
-        "date": "2022-04-14",
-        "yield_2y": 2.47,
-        "yield_10y": 2.83,
-        "yield_30y": 2.92,
-        "spread_10_2": 0.36,
-        "spread_10_3m": 2.04
-      },
-      {
-        "date": "2022-04-18",
-        "yield_2y": 2.46,
-        "yield_10y": 2.85,
-        "yield_30y": 2.95,
-        "spread_10_2": 0.39,
-        "spread_10_3m": 2.04
-      },
-      {
-        "date": "2022-04-19",
-        "yield_2y": 2.61,
-        "yield_10y": 2.93,
-        "yield_30y": 3.01,
-        "spread_10_2": 0.32,
-        "spread_10_3m": 2.12
-      },
-      {
-        "date": "2022-04-20",
-        "yield_2y": 2.6,
-        "yield_10y": 2.85,
-        "yield_30y": 2.9,
-        "spread_10_2": 0.25,
-        "spread_10_3m": 2.03
-      },
-      {
-        "date": "2022-04-21",
-        "yield_2y": 2.68,
-        "yield_10y": 2.9,
-        "yield_30y": 2.94,
-        "spread_10_2": 0.22,
-        "spread_10_3m": 2.07
-      },
-      {
-        "date": "2022-04-22",
-        "yield_2y": 2.72,
-        "yield_10y": 2.9,
-        "yield_30y": 2.95,
-        "spread_10_2": 0.18,
-        "spread_10_3m": 2.07
-      },
-      {
-        "date": "2022-04-25",
-        "yield_2y": 2.63,
-        "yield_10y": 2.81,
-        "yield_30y": 2.88,
-        "spread_10_2": 0.18,
-        "spread_10_3m": 1.9
-      },
-      {
-        "date": "2022-04-26",
-        "yield_2y": 2.54,
-        "yield_10y": 2.77,
-        "yield_30y": 2.86,
-        "spread_10_2": 0.23,
-        "spread_10_3m": 1.94
-      },
-      {
-        "date": "2022-04-27",
-        "yield_2y": 2.58,
-        "yield_10y": 2.82,
-        "yield_30y": 2.91,
-        "spread_10_2": 0.24,
-        "spread_10_3m": 2.0
-      },
-      {
-        "date": "2022-04-28",
-        "yield_2y": 2.63,
-        "yield_10y": 2.85,
-        "yield_30y": 2.92,
-        "spread_10_2": 0.22,
-        "spread_10_3m": 2.03
-      },
-      {
-        "date": "2022-04-29",
-        "yield_2y": 2.7,
-        "yield_10y": 2.89,
-        "yield_30y": 2.96,
-        "spread_10_2": 0.19,
-        "spread_10_3m": 2.04
-      },
-      {
-        "date": "2022-05-02",
-        "yield_2y": 2.73,
-        "yield_10y": 2.99,
-        "yield_30y": 3.07,
-        "spread_10_2": 0.26,
-        "spread_10_3m": 2.09
-      },
-      {
-        "date": "2022-05-03",
-        "yield_2y": 2.78,
-        "yield_10y": 2.97,
-        "yield_30y": 3.03,
-        "spread_10_2": 0.19,
-        "spread_10_3m": 2.06
-      },
-      {
-        "date": "2022-05-04",
-        "yield_2y": 2.66,
-        "yield_10y": 2.93,
-        "yield_30y": 3.01,
-        "spread_10_2": 0.27,
-        "spread_10_3m": 2.04
-      },
-      {
-        "date": "2022-05-05",
-        "yield_2y": 2.71,
-        "yield_10y": 3.05,
-        "yield_30y": 3.15,
-        "spread_10_2": 0.34,
-        "spread_10_3m": 2.2
-      },
-      {
-        "date": "2022-05-06",
-        "yield_2y": 2.72,
-        "yield_10y": 3.12,
-        "yield_30y": 3.23,
-        "spread_10_2": 0.4,
-        "spread_10_3m": 2.27
-      },
-      {
-        "date": "2022-05-09",
-        "yield_2y": 2.61,
-        "yield_10y": 3.05,
-        "yield_30y": 3.19,
-        "spread_10_2": 0.44,
-        "spread_10_3m": 2.13
-      },
-      {
-        "date": "2022-05-10",
-        "yield_2y": 2.62,
-        "yield_10y": 2.99,
-        "yield_30y": 3.12,
-        "spread_10_2": 0.37,
-        "spread_10_3m": 2.1
-      },
-      {
-        "date": "2022-05-11",
-        "yield_2y": 2.66,
-        "yield_10y": 2.91,
-        "yield_30y": 3.05,
-        "spread_10_2": 0.25,
-        "spread_10_3m": 2.0
-      },
-      {
-        "date": "2022-05-12",
-        "yield_2y": 2.56,
-        "yield_10y": 2.84,
-        "yield_30y": 3.0,
-        "spread_10_2": 0.28,
-        "spread_10_3m": 1.88
-      },
-      {
-        "date": "2022-05-13",
-        "yield_2y": 2.61,
-        "yield_10y": 2.93,
-        "yield_30y": 3.1,
-        "spread_10_2": 0.32,
-        "spread_10_3m": 1.9
-      },
-      {
-        "date": "2022-05-16",
-        "yield_2y": 2.58,
-        "yield_10y": 2.88,
-        "yield_30y": 3.09,
-        "spread_10_2": 0.3,
-        "spread_10_3m": 1.81
-      },
-      {
-        "date": "2022-05-17",
-        "yield_2y": 2.71,
-        "yield_10y": 2.98,
-        "yield_30y": 3.17,
-        "spread_10_2": 0.27,
-        "spread_10_3m": 1.92
-      },
-      {
-        "date": "2022-05-18",
-        "yield_2y": 2.68,
-        "yield_10y": 2.89,
-        "yield_30y": 3.07,
-        "spread_10_2": 0.21,
-        "spread_10_3m": 1.86
-      },
-      {
-        "date": "2022-05-19",
-        "yield_2y": 2.63,
-        "yield_10y": 2.84,
-        "yield_30y": 3.05,
-        "spread_10_2": 0.21,
-        "spread_10_3m": 1.79
-      },
-      {
-        "date": "2022-05-20",
-        "yield_2y": 2.6,
-        "yield_10y": 2.78,
-        "yield_30y": 2.99,
-        "spread_10_2": 0.18,
-        "spread_10_3m": 1.75
-      },
-      {
-        "date": "2022-05-23",
-        "yield_2y": 2.65,
-        "yield_10y": 2.86,
-        "yield_30y": 3.08,
-        "spread_10_2": 0.21,
-        "spread_10_3m": 1.79
-      },
-      {
-        "date": "2022-05-24",
-        "yield_2y": 2.5,
-        "yield_10y": 2.76,
-        "yield_30y": 2.98,
-        "spread_10_2": 0.26,
-        "spread_10_3m": 1.7
-      },
-      {
-        "date": "2022-05-25",
-        "yield_2y": 2.48,
-        "yield_10y": 2.75,
-        "yield_30y": 2.97,
-        "spread_10_2": 0.27,
-        "spread_10_3m": 1.69
-      },
-      {
-        "date": "2022-05-26",
-        "yield_2y": 2.46,
-        "yield_10y": 2.75,
-        "yield_30y": 2.99,
-        "spread_10_2": 0.29,
-        "spread_10_3m": 1.68
-      },
-      {
-        "date": "2022-05-27",
-        "yield_2y": 2.47,
-        "yield_10y": 2.74,
-        "yield_30y": 2.97,
-        "spread_10_2": 0.27,
-        "spread_10_3m": 1.66
-      },
-      {
-        "date": "2022-05-31",
-        "yield_2y": 2.53,
-        "yield_10y": 2.85,
-        "yield_30y": 3.07,
-        "spread_10_2": 0.32,
-        "spread_10_3m": 1.69
-      },
-      {
-        "date": "2022-06-01",
-        "yield_2y": 2.66,
-        "yield_10y": 2.94,
-        "yield_30y": 3.09,
-        "spread_10_2": 0.28,
-        "spread_10_3m": 1.79
-      },
-      {
-        "date": "2022-06-02",
-        "yield_2y": 2.65,
-        "yield_10y": 2.92,
-        "yield_30y": 3.09,
-        "spread_10_2": 0.27,
-        "spread_10_3m": 1.75
-      },
-      {
-        "date": "2022-06-03",
-        "yield_2y": 2.66,
-        "yield_10y": 2.96,
-        "yield_30y": 3.11,
-        "spread_10_2": 0.3,
-        "spread_10_3m": 1.75
-      },
-      {
-        "date": "2022-06-06",
-        "yield_2y": 2.73,
-        "yield_10y": 3.04,
-        "yield_30y": 3.19,
-        "spread_10_2": 0.31,
-        "spread_10_3m": 1.78
-      },
-      {
-        "date": "2022-06-07",
-        "yield_2y": 2.75,
-        "yield_10y": 2.98,
-        "yield_30y": 3.13,
-        "spread_10_2": 0.23,
-        "spread_10_3m": 1.72
-      },
-      {
-        "date": "2022-06-08",
-        "yield_2y": 2.78,
-        "yield_10y": 3.03,
-        "yield_30y": 3.18,
-        "spread_10_2": 0.25,
-        "spread_10_3m": 1.75
-      },
-      {
-        "date": "2022-06-09",
-        "yield_2y": 2.83,
-        "yield_10y": 3.04,
-        "yield_30y": 3.18,
-        "spread_10_2": 0.21,
-        "spread_10_3m": 1.74
-      },
-      {
-        "date": "2022-06-10",
-        "yield_2y": 3.06,
-        "yield_10y": 3.15,
-        "yield_30y": 3.2,
-        "spread_10_2": 0.09,
-        "spread_10_3m": 1.76
-      },
-      {
-        "date": "2022-06-13",
-        "yield_2y": 3.4,
-        "yield_10y": 3.43,
-        "yield_30y": 3.42,
-        "spread_10_2": 0.03,
-        "spread_10_3m": 1.7
-      },
-      {
-        "date": "2022-06-14",
-        "yield_2y": 3.45,
-        "yield_10y": 3.49,
-        "yield_30y": 3.45,
-        "spread_10_2": 0.04,
-        "spread_10_3m": 1.66
-      },
-      {
-        "date": "2022-06-15",
-        "yield_2y": 3.2,
-        "yield_10y": 3.33,
-        "yield_30y": 3.39,
-        "spread_10_2": 0.13,
-        "spread_10_3m": 1.59
-      },
-      {
-        "date": "2022-06-16",
-        "yield_2y": 3.14,
-        "yield_10y": 3.28,
-        "yield_30y": 3.35,
-        "spread_10_2": 0.14,
-        "spread_10_3m": 1.69
-      },
-      {
-        "date": "2022-06-17",
-        "yield_2y": 3.17,
-        "yield_10y": 3.25,
-        "yield_30y": 3.3,
-        "spread_10_2": 0.08,
-        "spread_10_3m": 1.62
-      },
-      {
-        "date": "2022-06-21",
-        "yield_2y": 3.21,
-        "yield_10y": 3.31,
-        "yield_30y": 3.39,
-        "spread_10_2": 0.1,
-        "spread_10_3m": 1.61
-      },
-      {
-        "date": "2022-06-22",
-        "yield_2y": 3.06,
-        "yield_10y": 3.16,
-        "yield_30y": 3.25,
-        "spread_10_2": 0.1,
-        "spread_10_3m": 1.55
-      },
-      {
-        "date": "2022-06-23",
-        "yield_2y": 3.01,
-        "yield_10y": 3.09,
-        "yield_30y": 3.21,
-        "spread_10_2": 0.08,
-        "spread_10_3m": 1.44
-      },
-      {
-        "date": "2022-06-24",
-        "yield_2y": 3.04,
-        "yield_10y": 3.13,
-        "yield_30y": 3.26,
-        "spread_10_2": 0.09,
-        "spread_10_3m": 1.4
-      },
-      {
-        "date": "2022-06-27",
-        "yield_2y": 3.08,
-        "yield_10y": 3.2,
-        "yield_30y": 3.31,
-        "spread_10_2": 0.12,
-        "spread_10_3m": 1.41
-      },
-      {
-        "date": "2022-06-28",
-        "yield_2y": 3.1,
-        "yield_10y": 3.2,
-        "yield_30y": 3.3,
-        "spread_10_2": 0.1,
-        "spread_10_3m": 1.41
-      },
-      {
-        "date": "2022-06-29",
-        "yield_2y": 3.06,
-        "yield_10y": 3.1,
-        "yield_30y": 3.22,
-        "spread_10_2": 0.04,
-        "spread_10_3m": 1.32
-      },
-      {
-        "date": "2022-06-30",
-        "yield_2y": 2.92,
-        "yield_10y": 2.98,
-        "yield_30y": 3.14,
-        "spread_10_2": 0.06,
-        "spread_10_3m": 1.26
-      },
-      {
-        "date": "2022-07-01",
-        "yield_2y": 2.84,
-        "yield_10y": 2.88,
-        "yield_30y": 3.11,
-        "spread_10_2": 0.04,
-        "spread_10_3m": 1.15
-      },
-      {
-        "date": "2022-07-05",
-        "yield_2y": 2.82,
-        "yield_10y": 2.82,
-        "yield_30y": 3.05,
-        "spread_10_2": 0.0,
-        "spread_10_3m": 0.92
-      },
-      {
-        "date": "2022-07-06",
-        "yield_2y": 2.97,
-        "yield_10y": 2.93,
-        "yield_30y": 3.14,
-        "spread_10_2": -0.04,
-        "spread_10_3m": 1.03
-      },
-      {
-        "date": "2022-07-07",
-        "yield_2y": 3.03,
-        "yield_10y": 3.01,
-        "yield_30y": 3.2,
-        "spread_10_2": -0.02,
-        "spread_10_3m": 1.06
-      },
-      {
-        "date": "2022-07-08",
-        "yield_2y": 3.12,
-        "yield_10y": 3.09,
-        "yield_30y": 3.27,
-        "spread_10_2": -0.03,
-        "spread_10_3m": 1.11
-      },
-      {
-        "date": "2022-07-11",
-        "yield_2y": 3.07,
-        "yield_10y": 2.99,
-        "yield_30y": 3.18,
-        "spread_10_2": -0.08,
-        "spread_10_3m": 0.81
-      },
-      {
-        "date": "2022-07-12",
-        "yield_2y": 3.03,
-        "yield_10y": 2.96,
-        "yield_30y": 3.13,
-        "spread_10_2": -0.07,
-        "spread_10_3m": 0.74
-      },
-      {
-        "date": "2022-07-13",
-        "yield_2y": 3.13,
-        "yield_10y": 2.91,
-        "yield_30y": 3.08,
-        "spread_10_2": -0.22,
-        "spread_10_3m": 0.52
-      },
-      {
-        "date": "2022-07-14",
-        "yield_2y": 3.15,
-        "yield_10y": 2.96,
-        "yield_30y": 3.11,
-        "spread_10_2": -0.19,
-        "spread_10_3m": 0.56
-      },
-      {
-        "date": "2022-07-15",
-        "yield_2y": 3.13,
-        "yield_10y": 2.93,
-        "yield_30y": 3.1,
-        "spread_10_2": -0.2,
-        "spread_10_3m": 0.56
-      },
-      {
-        "date": "2022-07-18",
-        "yield_2y": 3.15,
-        "yield_10y": 2.96,
-        "yield_30y": 3.14,
-        "spread_10_2": -0.19,
-        "spread_10_3m": 0.46
-      },
-      {
-        "date": "2022-07-19",
-        "yield_2y": 3.23,
-        "yield_10y": 3.01,
-        "yield_30y": 3.17,
-        "spread_10_2": -0.22,
-        "spread_10_3m": 0.49
-      },
-      {
-        "date": "2022-07-20",
-        "yield_2y": 3.25,
-        "yield_10y": 3.04,
-        "yield_30y": 3.17,
-        "spread_10_2": -0.21,
-        "spread_10_3m": 0.53
-      },
-      {
-        "date": "2022-07-21",
-        "yield_2y": 3.1,
-        "yield_10y": 2.91,
-        "yield_30y": 3.08,
-        "spread_10_2": -0.19,
-        "spread_10_3m": 0.43
-      },
-      {
-        "date": "2022-07-22",
-        "yield_2y": 2.98,
-        "yield_10y": 2.77,
-        "yield_30y": 3.0,
-        "spread_10_2": -0.21,
-        "spread_10_3m": 0.28
-      },
-      {
-        "date": "2022-07-25",
-        "yield_2y": 3.0,
-        "yield_10y": 2.81,
-        "yield_30y": 3.04,
-        "spread_10_2": -0.19,
-        "spread_10_3m": 0.19
-      },
-      {
-        "date": "2022-07-26",
-        "yield_2y": 3.02,
-        "yield_10y": 2.81,
-        "yield_30y": 3.03,
-        "spread_10_2": -0.21,
-        "spread_10_3m": 0.26
-      },
-      {
-        "date": "2022-07-27",
-        "yield_2y": 2.96,
-        "yield_10y": 2.78,
-        "yield_30y": 3.03,
-        "spread_10_2": -0.18,
-        "spread_10_3m": 0.34
-      },
-      {
-        "date": "2022-07-28",
-        "yield_2y": 2.85,
-        "yield_10y": 2.68,
-        "yield_30y": 3.02,
-        "spread_10_2": -0.17,
-        "spread_10_3m": 0.26
-      },
-      {
-        "date": "2022-07-29",
-        "yield_2y": 2.89,
-        "yield_10y": 2.67,
-        "yield_30y": 3.0,
-        "spread_10_2": -0.22,
-        "spread_10_3m": 0.26
-      },
-      {
-        "date": "2022-08-01",
-        "yield_2y": 2.9,
-        "yield_10y": 2.6,
-        "yield_30y": 2.92,
-        "spread_10_2": -0.3,
-        "spread_10_3m": 0.04
-      },
-      {
-        "date": "2022-08-02",
-        "yield_2y": 3.06,
-        "yield_10y": 2.75,
-        "yield_30y": 3.0,
-        "spread_10_2": -0.31,
-        "spread_10_3m": 0.19
-      },
-      {
-        "date": "2022-08-03",
-        "yield_2y": 3.1,
-        "yield_10y": 2.73,
-        "yield_30y": 2.96,
-        "spread_10_2": -0.37,
-        "spread_10_3m": 0.21
-      },
-      {
-        "date": "2022-08-04",
-        "yield_2y": 3.03,
-        "yield_10y": 2.68,
-        "yield_30y": 2.97,
-        "spread_10_2": -0.35,
-        "spread_10_3m": 0.18
-      },
-      {
-        "date": "2022-08-05",
-        "yield_2y": 3.24,
-        "yield_10y": 2.83,
-        "yield_30y": 3.06,
-        "spread_10_2": -0.41,
-        "spread_10_3m": 0.25
-      },
-      {
-        "date": "2022-08-08",
-        "yield_2y": 3.21,
-        "yield_10y": 2.77,
-        "yield_30y": 3.0,
-        "spread_10_2": -0.44,
-        "spread_10_3m": 0.12
-      },
-      {
-        "date": "2022-08-09",
-        "yield_2y": 3.28,
-        "yield_10y": 2.8,
-        "yield_30y": 3.01,
-        "spread_10_2": -0.48,
-        "spread_10_3m": 0.13
-      },
-      {
-        "date": "2022-08-10",
-        "yield_2y": 3.23,
-        "yield_10y": 2.78,
-        "yield_30y": 3.04,
-        "spread_10_2": -0.45,
-        "spread_10_3m": 0.13
-      },
-      {
-        "date": "2022-08-11",
-        "yield_2y": 3.23,
-        "yield_10y": 2.87,
-        "yield_30y": 3.15,
-        "spread_10_2": -0.36,
-        "spread_10_3m": 0.25
-      },
-      {
-        "date": "2022-08-12",
-        "yield_2y": 3.25,
-        "yield_10y": 2.84,
-        "yield_30y": 3.12,
-        "spread_10_2": -0.41,
-        "spread_10_3m": 0.21
-      },
-      {
-        "date": "2022-08-15",
-        "yield_2y": 3.2,
-        "yield_10y": 2.79,
-        "yield_30y": 3.1,
-        "spread_10_2": -0.41,
-        "spread_10_3m": 0.07
-      },
-      {
-        "date": "2022-08-16",
-        "yield_2y": 3.25,
-        "yield_10y": 2.82,
-        "yield_30y": 3.11,
-        "spread_10_2": -0.43,
-        "spread_10_3m": 0.12
-      },
-      {
-        "date": "2022-08-17",
-        "yield_2y": 3.28,
-        "yield_10y": 2.89,
-        "yield_30y": 3.15,
-        "spread_10_2": -0.39,
-        "spread_10_3m": 0.21
-      },
-      {
-        "date": "2022-08-18",
-        "yield_2y": 3.22,
-        "yield_10y": 2.88,
-        "yield_30y": 3.14,
-        "spread_10_2": -0.34,
-        "spread_10_3m": 0.17
-      },
-      {
-        "date": "2022-08-19",
-        "yield_2y": 3.25,
-        "yield_10y": 2.98,
-        "yield_30y": 3.22,
-        "spread_10_2": -0.27,
-        "spread_10_3m": 0.24
-      },
-      {
-        "date": "2022-08-22",
-        "yield_2y": 3.32,
-        "yield_10y": 3.03,
-        "yield_30y": 3.24,
-        "spread_10_2": -0.29,
-        "spread_10_3m": 0.21
-      },
-      {
-        "date": "2022-08-23",
-        "yield_2y": 3.29,
-        "yield_10y": 3.05,
-        "yield_30y": 3.26,
-        "spread_10_2": -0.24,
-        "spread_10_3m": 0.25
-      },
-      {
-        "date": "2022-08-24",
-        "yield_2y": 3.36,
-        "yield_10y": 3.11,
-        "yield_30y": 3.32,
-        "spread_10_2": -0.25,
-        "spread_10_3m": 0.29
-      },
-      {
-        "date": "2022-08-25",
-        "yield_2y": 3.35,
-        "yield_10y": 3.03,
-        "yield_30y": 3.25,
-        "spread_10_2": -0.32,
-        "spread_10_3m": 0.15
-      },
-      {
-        "date": "2022-08-26",
-        "yield_2y": 3.37,
-        "yield_10y": 3.04,
-        "yield_30y": 3.21,
-        "spread_10_2": -0.33,
-        "spread_10_3m": 0.15
-      },
-      {
-        "date": "2022-08-29",
-        "yield_2y": 3.42,
-        "yield_10y": 3.12,
-        "yield_30y": 3.25,
-        "spread_10_2": -0.3,
-        "spread_10_3m": 0.15
-      },
-      {
-        "date": "2022-08-30",
-        "yield_2y": 3.46,
-        "yield_10y": 3.11,
-        "yield_30y": 3.23,
-        "spread_10_2": -0.35,
-        "spread_10_3m": 0.14
-      },
-      {
-        "date": "2022-08-31",
-        "yield_2y": 3.45,
-        "yield_10y": 3.15,
-        "yield_30y": 3.27,
-        "spread_10_2": -0.3,
-        "spread_10_3m": 0.19
-      },
-      {
-        "date": "2022-09-01",
-        "yield_2y": 3.51,
-        "yield_10y": 3.26,
-        "yield_30y": 3.37,
-        "spread_10_2": -0.25,
-        "spread_10_3m": 0.29
-      },
-      {
-        "date": "2022-09-02",
-        "yield_2y": 3.4,
-        "yield_10y": 3.2,
-        "yield_30y": 3.35,
-        "spread_10_2": -0.2,
-        "spread_10_3m": 0.26
-      },
-      {
-        "date": "2022-09-06",
-        "yield_2y": 3.5,
-        "yield_10y": 3.33,
-        "yield_30y": 3.49,
-        "spread_10_2": -0.17,
-        "spread_10_3m": 0.29
-      },
-      {
-        "date": "2022-09-07",
-        "yield_2y": 3.45,
-        "yield_10y": 3.27,
-        "yield_30y": 3.42,
-        "spread_10_2": -0.18,
-        "spread_10_3m": 0.2
-      },
-      {
-        "date": "2022-09-08",
-        "yield_2y": 3.48,
-        "yield_10y": 3.29,
-        "yield_30y": 3.45,
-        "spread_10_2": -0.19,
-        "spread_10_3m": 0.23
-      },
-      {
-        "date": "2022-09-09",
-        "yield_2y": 3.56,
-        "yield_10y": 3.33,
-        "yield_30y": 3.47,
-        "spread_10_2": -0.23,
-        "spread_10_3m": 0.25
-      },
-      {
-        "date": "2022-09-12",
-        "yield_2y": 3.58,
-        "yield_10y": 3.37,
-        "yield_30y": 3.53,
-        "spread_10_2": -0.21,
-        "spread_10_3m": 0.2
-      },
-      {
-        "date": "2022-09-13",
-        "yield_2y": 3.75,
-        "yield_10y": 3.42,
-        "yield_30y": 3.51,
-        "spread_10_2": -0.33,
-        "spread_10_3m": 0.14
-      },
-      {
-        "date": "2022-09-14",
-        "yield_2y": 3.78,
-        "yield_10y": 3.41,
-        "yield_30y": 3.47,
-        "spread_10_2": -0.37,
-        "spread_10_3m": 0.17
-      },
-      {
-        "date": "2022-09-15",
-        "yield_2y": 3.87,
-        "yield_10y": 3.45,
-        "yield_30y": 3.48,
-        "spread_10_2": -0.42,
-        "spread_10_3m": 0.23
-      },
-      {
-        "date": "2022-09-16",
-        "yield_2y": 3.85,
-        "yield_10y": 3.45,
-        "yield_30y": 3.52,
-        "spread_10_2": -0.4,
-        "spread_10_3m": 0.25
-      },
-      {
-        "date": "2022-09-19",
-        "yield_2y": 3.95,
-        "yield_10y": 3.49,
-        "yield_30y": 3.52,
-        "spread_10_2": -0.46,
-        "spread_10_3m": 0.12
-      },
-      {
-        "date": "2022-09-20",
-        "yield_2y": 3.96,
-        "yield_10y": 3.57,
-        "yield_30y": 3.59,
-        "spread_10_2": -0.39,
-        "spread_10_3m": 0.22
-      },
-      {
-        "date": "2022-09-21",
-        "yield_2y": 4.02,
-        "yield_10y": 3.51,
-        "yield_30y": 3.5,
-        "spread_10_2": -0.51,
-        "spread_10_3m": 0.2
-      },
-      {
-        "date": "2022-09-22",
-        "yield_2y": 4.11,
-        "yield_10y": 3.7,
-        "yield_30y": 3.65,
-        "spread_10_2": -0.41,
-        "spread_10_3m": 0.41
-      },
-      {
-        "date": "2022-09-23",
-        "yield_2y": 4.2,
-        "yield_10y": 3.69,
-        "yield_30y": 3.61,
-        "spread_10_2": -0.51,
-        "spread_10_3m": 0.45
-      },
-      {
-        "date": "2022-09-26",
-        "yield_2y": 4.27,
-        "yield_10y": 3.88,
-        "yield_30y": 3.72,
-        "spread_10_2": -0.39,
-        "spread_10_3m": 0.49
-      },
-      {
-        "date": "2022-09-27",
-        "yield_2y": 4.3,
-        "yield_10y": 3.97,
-        "yield_30y": 3.87,
-        "spread_10_2": -0.33,
-        "spread_10_3m": 0.62
-      },
-      {
-        "date": "2022-09-28",
-        "yield_2y": 4.07,
-        "yield_10y": 3.72,
-        "yield_30y": 3.7,
-        "spread_10_2": -0.35,
-        "spread_10_3m": 0.32
-      },
-      {
-        "date": "2022-09-29",
-        "yield_2y": 4.16,
-        "yield_10y": 3.76,
-        "yield_30y": 3.71,
-        "spread_10_2": -0.4,
-        "spread_10_3m": 0.4
-      },
-      {
-        "date": "2022-09-30",
-        "yield_2y": 4.22,
-        "yield_10y": 3.83,
-        "yield_30y": 3.79,
-        "spread_10_2": -0.39,
-        "spread_10_3m": 0.5
-      },
-      {
-        "date": "2022-10-03",
-        "yield_2y": 4.12,
-        "yield_10y": 3.67,
-        "yield_30y": 3.73,
-        "spread_10_2": -0.45,
-        "spread_10_3m": 0.21
-      },
-      {
-        "date": "2022-10-04",
-        "yield_2y": 4.1,
-        "yield_10y": 3.62,
-        "yield_30y": 3.7,
-        "spread_10_2": -0.48,
-        "spread_10_3m": 0.17
-      },
-      {
-        "date": "2022-10-05",
-        "yield_2y": 4.15,
-        "yield_10y": 3.76,
-        "yield_30y": 3.78,
-        "spread_10_2": -0.39,
-        "spread_10_3m": 0.3
-      },
-      {
-        "date": "2022-10-06",
-        "yield_2y": 4.23,
-        "yield_10y": 3.83,
-        "yield_30y": 3.81,
-        "spread_10_2": -0.4,
-        "spread_10_3m": 0.37
-      },
-      {
-        "date": "2022-10-07",
-        "yield_2y": 4.3,
-        "yield_10y": 3.89,
-        "yield_30y": 3.86,
-        "spread_10_2": -0.41,
-        "spread_10_3m": 0.44
-      },
-      {
-        "date": "2022-10-11",
-        "yield_2y": 4.3,
-        "yield_10y": 3.93,
-        "yield_30y": 3.92,
-        "spread_10_2": -0.37,
-        "spread_10_3m": 0.26
-      },
-      {
-        "date": "2022-10-12",
-        "yield_2y": 4.28,
-        "yield_10y": 3.91,
-        "yield_30y": 3.9,
-        "spread_10_2": -0.37,
-        "spread_10_3m": 0.21
-      },
-      {
-        "date": "2022-10-13",
-        "yield_2y": 4.47,
-        "yield_10y": 3.97,
-        "yield_30y": 3.97,
-        "spread_10_2": -0.5,
-        "spread_10_3m": 0.18
-      },
-      {
-        "date": "2022-10-14",
-        "yield_2y": 4.48,
-        "yield_10y": 4.0,
-        "yield_30y": 3.99,
-        "spread_10_2": -0.48,
-        "spread_10_3m": 0.19
-      },
-      {
-        "date": "2022-10-17",
-        "yield_2y": 4.45,
-        "yield_10y": 4.02,
-        "yield_30y": 4.04,
-        "spread_10_2": -0.43,
-        "spread_10_3m": 0.05
-      },
-      {
-        "date": "2022-10-18",
-        "yield_2y": 4.43,
-        "yield_10y": 4.01,
-        "yield_30y": 4.04,
-        "spread_10_2": -0.42,
-        "spread_10_3m": -0.03
-      },
-      {
-        "date": "2022-10-19",
-        "yield_2y": 4.55,
-        "yield_10y": 4.14,
-        "yield_30y": 4.15,
-        "spread_10_2": -0.41,
-        "spread_10_3m": 0.07
-      },
-      {
-        "date": "2022-10-20",
-        "yield_2y": 4.62,
-        "yield_10y": 4.24,
-        "yield_30y": 4.24,
-        "spread_10_2": -0.38,
-        "spread_10_3m": 0.15
-      },
-      {
-        "date": "2022-10-21",
-        "yield_2y": 4.49,
-        "yield_10y": 4.21,
-        "yield_30y": 4.33,
-        "spread_10_2": -0.28,
-        "spread_10_3m": 0.12
-      },
-      {
-        "date": "2022-10-24",
-        "yield_2y": 4.5,
-        "yield_10y": 4.25,
-        "yield_30y": 4.4,
-        "spread_10_2": -0.25,
-        "spread_10_3m": 0.09
-      },
-      {
-        "date": "2022-10-25",
-        "yield_2y": 4.42,
-        "yield_10y": 4.1,
-        "yield_30y": 4.26,
-        "spread_10_2": -0.32,
-        "spread_10_3m": -0.04
-      },
-      {
-        "date": "2022-10-26",
-        "yield_2y": 4.39,
-        "yield_10y": 4.04,
-        "yield_30y": 4.19,
-        "spread_10_2": -0.35,
-        "spread_10_3m": -0.07
-      },
-      {
-        "date": "2022-10-27",
-        "yield_2y": 4.3,
-        "yield_10y": 3.96,
-        "yield_30y": 4.12,
-        "spread_10_2": -0.34,
-        "spread_10_3m": -0.17
-      },
-      {
-        "date": "2022-10-28",
-        "yield_2y": 4.41,
-        "yield_10y": 4.02,
-        "yield_30y": 4.15,
-        "spread_10_2": -0.39,
-        "spread_10_3m": -0.16
-      },
-      {
-        "date": "2022-10-31",
-        "yield_2y": 4.51,
-        "yield_10y": 4.1,
-        "yield_30y": 4.22,
-        "spread_10_2": -0.41,
-        "spread_10_3m": -0.12
-      },
-      {
-        "date": "2022-11-01",
-        "yield_2y": 4.54,
-        "yield_10y": 4.07,
-        "yield_30y": 4.14,
-        "spread_10_2": -0.47,
-        "spread_10_3m": -0.16
-      },
-      {
-        "date": "2022-11-02",
-        "yield_2y": 4.61,
-        "yield_10y": 4.1,
-        "yield_30y": 4.15,
-        "spread_10_2": -0.51,
-        "spread_10_3m": -0.12
-      },
-      {
-        "date": "2022-11-03",
-        "yield_2y": 4.71,
-        "yield_10y": 4.14,
-        "yield_30y": 4.18,
-        "spread_10_2": -0.57,
-        "spread_10_3m": -0.11
-      },
-      {
-        "date": "2022-11-04",
-        "yield_2y": 4.66,
-        "yield_10y": 4.17,
-        "yield_30y": 4.27,
-        "spread_10_2": -0.49,
-        "spread_10_3m": -0.04
-      },
-      {
-        "date": "2022-11-07",
-        "yield_2y": 4.72,
-        "yield_10y": 4.22,
-        "yield_30y": 4.34,
-        "spread_10_2": -0.5,
-        "spread_10_3m": -0.07
-      },
-      {
-        "date": "2022-11-08",
-        "yield_2y": 4.67,
-        "yield_10y": 4.14,
-        "yield_30y": 4.28,
-        "spread_10_2": -0.53,
-        "spread_10_3m": -0.14
-      },
-      {
-        "date": "2022-11-09",
-        "yield_2y": 4.61,
-        "yield_10y": 4.12,
-        "yield_30y": 4.31,
-        "spread_10_2": -0.49,
-        "spread_10_3m": -0.17
-      },
-      {
-        "date": "2022-11-10",
-        "yield_2y": 4.34,
-        "yield_10y": 3.82,
-        "yield_30y": 4.03,
-        "spread_10_2": -0.52,
-        "spread_10_3m": -0.46
-      },
-      {
-        "date": "2022-11-14",
-        "yield_2y": 4.4,
-        "yield_10y": 3.88,
-        "yield_30y": 4.07,
-        "spread_10_2": -0.52,
-        "spread_10_3m": -0.46
-      },
-      {
-        "date": "2022-11-15",
-        "yield_2y": 4.37,
-        "yield_10y": 3.8,
-        "yield_30y": 3.98,
-        "spread_10_2": -0.57,
-        "spread_10_3m": -0.51
-      },
-      {
-        "date": "2022-11-16",
-        "yield_2y": 4.35,
-        "yield_10y": 3.67,
-        "yield_30y": 3.85,
-        "spread_10_2": -0.68,
-        "spread_10_3m": -0.65
-      },
-      {
-        "date": "2022-11-17",
-        "yield_2y": 4.43,
-        "yield_10y": 3.77,
-        "yield_30y": 3.89,
-        "spread_10_2": -0.66,
-        "spread_10_3m": -0.55
-      },
-      {
-        "date": "2022-11-18",
-        "yield_2y": 4.51,
-        "yield_10y": 3.82,
-        "yield_30y": 3.92,
-        "spread_10_2": -0.69,
-        "spread_10_3m": -0.52
-      },
-      {
-        "date": "2022-11-21",
-        "yield_2y": 4.48,
-        "yield_10y": 3.83,
-        "yield_30y": 3.91,
-        "spread_10_2": -0.65,
-        "spread_10_3m": -0.58
-      },
-      {
-        "date": "2022-11-22",
-        "yield_2y": 4.47,
-        "yield_10y": 3.76,
-        "yield_30y": 3.83,
-        "spread_10_2": -0.71,
-        "spread_10_3m": -0.64
-      },
-      {
-        "date": "2022-11-23",
-        "yield_2y": 4.46,
-        "yield_10y": 3.71,
-        "yield_30y": 3.74,
-        "spread_10_2": -0.75,
-        "spread_10_3m": -0.69
-      },
-      {
-        "date": "2022-11-25",
-        "yield_2y": 4.42,
-        "yield_10y": 3.68,
-        "yield_30y": 3.74,
-        "spread_10_2": -0.74,
-        "spread_10_3m": -0.73
-      },
-      {
-        "date": "2022-11-28",
-        "yield_2y": 4.46,
-        "yield_10y": 3.69,
-        "yield_30y": 3.74,
-        "spread_10_2": -0.77,
-        "spread_10_3m": -0.72
-      },
-      {
-        "date": "2022-11-29",
-        "yield_2y": 4.48,
-        "yield_10y": 3.75,
-        "yield_30y": 3.81,
-        "spread_10_2": -0.73,
-        "spread_10_3m": -0.63
-      },
-      {
-        "date": "2022-11-30",
-        "yield_2y": 4.38,
-        "yield_10y": 3.68,
-        "yield_30y": 3.8,
-        "spread_10_2": -0.7,
-        "spread_10_3m": -0.69
-      },
-      {
-        "date": "2022-12-01",
-        "yield_2y": 4.25,
-        "yield_10y": 3.53,
-        "yield_30y": 3.64,
-        "spread_10_2": -0.72,
-        "spread_10_3m": -0.8
-      },
-      {
-        "date": "2022-12-02",
-        "yield_2y": 4.28,
-        "yield_10y": 3.51,
-        "yield_30y": 3.56,
-        "spread_10_2": -0.77,
-        "spread_10_3m": -0.83
-      },
-      {
-        "date": "2022-12-05",
-        "yield_2y": 4.41,
-        "yield_10y": 3.6,
-        "yield_30y": 3.62,
-        "spread_10_2": -0.81,
-        "spread_10_3m": -0.76
-      },
-      {
-        "date": "2022-12-06",
-        "yield_2y": 4.34,
-        "yield_10y": 3.51,
-        "yield_30y": 3.52,
-        "spread_10_2": -0.83,
-        "spread_10_3m": -0.86
-      },
-      {
-        "date": "2022-12-07",
-        "yield_2y": 4.26,
-        "yield_10y": 3.42,
-        "yield_30y": 3.42,
-        "spread_10_2": -0.84,
-        "spread_10_3m": -0.87
-      },
-      {
-        "date": "2022-12-08",
-        "yield_2y": 4.31,
-        "yield_10y": 3.48,
-        "yield_30y": 3.44,
-        "spread_10_2": -0.83,
-        "spread_10_3m": -0.8
-      },
-      {
-        "date": "2022-12-09",
-        "yield_2y": 4.33,
-        "yield_10y": 3.57,
-        "yield_30y": 3.56,
-        "spread_10_2": -0.76,
-        "spread_10_3m": -0.74
-      },
-      {
-        "date": "2022-12-12",
-        "yield_2y": 4.39,
-        "yield_10y": 3.61,
-        "yield_30y": 3.57,
-        "spread_10_2": -0.78,
-        "spread_10_3m": -0.77
-      },
-      {
-        "date": "2022-12-13",
-        "yield_2y": 4.22,
-        "yield_10y": 3.51,
-        "yield_30y": 3.53,
-        "spread_10_2": -0.71,
-        "spread_10_3m": -0.84
-      },
-      {
-        "date": "2022-12-14",
-        "yield_2y": 4.23,
-        "yield_10y": 3.49,
-        "yield_30y": 3.52,
-        "spread_10_2": -0.74,
-        "spread_10_3m": -0.84
-      },
-      {
-        "date": "2022-12-15",
-        "yield_2y": 4.23,
-        "yield_10y": 3.44,
-        "yield_30y": 3.48,
-        "spread_10_2": -0.79,
-        "spread_10_3m": -0.9
-      },
-      {
-        "date": "2022-12-16",
-        "yield_2y": 4.17,
-        "yield_10y": 3.48,
-        "yield_30y": 3.53,
-        "spread_10_2": -0.69,
-        "spread_10_3m": -0.83
-      },
-      {
-        "date": "2022-12-19",
-        "yield_2y": 4.25,
-        "yield_10y": 3.57,
-        "yield_30y": 3.62,
-        "spread_10_2": -0.68,
-        "spread_10_3m": -0.8
-      },
-      {
-        "date": "2022-12-20",
-        "yield_2y": 4.25,
-        "yield_10y": 3.69,
-        "yield_30y": 3.74,
-        "spread_10_2": -0.56,
-        "spread_10_3m": -0.66
-      },
-      {
-        "date": "2022-12-21",
-        "yield_2y": 4.21,
-        "yield_10y": 3.68,
-        "yield_30y": 3.74,
-        "spread_10_2": -0.53,
-        "spread_10_3m": -0.65
-      },
-      {
-        "date": "2022-12-22",
-        "yield_2y": 4.24,
-        "yield_10y": 3.67,
-        "yield_30y": 3.73,
-        "spread_10_2": -0.57,
-        "spread_10_3m": -0.68
-      },
-      {
-        "date": "2022-12-23",
-        "yield_2y": 4.31,
-        "yield_10y": 3.75,
-        "yield_30y": 3.82,
-        "spread_10_2": -0.56,
-        "spread_10_3m": -0.59
-      },
-      {
-        "date": "2022-12-27",
-        "yield_2y": 4.32,
-        "yield_10y": 3.84,
-        "yield_30y": 3.93,
-        "spread_10_2": -0.48,
-        "spread_10_3m": -0.62
-      },
-      {
-        "date": "2022-12-28",
-        "yield_2y": 4.31,
-        "yield_10y": 3.88,
-        "yield_30y": 3.98,
-        "spread_10_2": -0.43,
-        "spread_10_3m": -0.58
-      },
-      {
-        "date": "2022-12-29",
-        "yield_2y": 4.34,
-        "yield_10y": 3.83,
-        "yield_30y": 3.92,
-        "spread_10_2": -0.51,
-        "spread_10_3m": -0.62
-      },
-      {
-        "date": "2022-12-30",
-        "yield_2y": 4.41,
-        "yield_10y": 3.88,
-        "yield_30y": 3.97,
-        "spread_10_2": -0.53,
-        "spread_10_3m": -0.54
-      },
       {
         "date": "2023-01-03",
         "yield_2y": 4.4,
@@ -10157,6 +8165,14 @@
         "yield_30y": 5.47,
         "spread_10_2": 0.23,
         "spread_10_3m": 0.6
+      },
+      {
+        "date": "2026-12-31",
+        "yield_2y": 4.98,
+        "yield_10y": 5.21,
+        "yield_30y": 5.59,
+        "spread_10_2": 0.23,
+        "spread_10_3m": 0.75
       }
     ]
   },
@@ -10165,2000 +8181,8 @@
     "current_10y": 7.08,
     "current_30y": 7.61,
     "current_spread_10_2": 0.6,
-    "current_repo_rate": 6.0,
+    "current_repo_rate": 5.5,
     "history": [
-      {
-        "date": "2022-01-03",
-        "yield_2y": 5.07,
-        "yield_10y": 6.47,
-        "yield_30y": 7.21,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-04",
-        "yield_2y": 5.07,
-        "yield_10y": 6.47,
-        "yield_30y": 7.21,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-05",
-        "yield_2y": 5.08,
-        "yield_10y": 6.48,
-        "yield_30y": 7.22,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-06",
-        "yield_2y": 5.09,
-        "yield_10y": 6.48,
-        "yield_30y": 7.22,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-07",
-        "yield_2y": 5.09,
-        "yield_10y": 6.49,
-        "yield_30y": 7.23,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-10",
-        "yield_2y": 5.11,
-        "yield_10y": 6.51,
-        "yield_30y": 7.24,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-11",
-        "yield_2y": 5.12,
-        "yield_10y": 6.51,
-        "yield_30y": 7.24,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-12",
-        "yield_2y": 5.12,
-        "yield_10y": 6.52,
-        "yield_30y": 7.24,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-13",
-        "yield_2y": 5.13,
-        "yield_10y": 6.53,
-        "yield_30y": 7.25,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-14",
-        "yield_2y": 5.14,
-        "yield_10y": 6.53,
-        "yield_30y": 7.25,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-18",
-        "yield_2y": 5.16,
-        "yield_10y": 6.55,
-        "yield_30y": 7.27,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-19",
-        "yield_2y": 5.17,
-        "yield_10y": 6.56,
-        "yield_30y": 7.27,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-20",
-        "yield_2y": 5.17,
-        "yield_10y": 6.57,
-        "yield_30y": 7.27,
-        "spread_10_2": 1.4,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-21",
-        "yield_2y": 5.18,
-        "yield_10y": 6.57,
-        "yield_30y": 7.28,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-24",
-        "yield_2y": 5.2,
-        "yield_10y": 6.59,
-        "yield_30y": 7.29,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-25",
-        "yield_2y": 5.2,
-        "yield_10y": 6.59,
-        "yield_30y": 7.29,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-26",
-        "yield_2y": 5.21,
-        "yield_10y": 6.6,
-        "yield_30y": 7.3,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-27",
-        "yield_2y": 5.22,
-        "yield_10y": 6.61,
-        "yield_30y": 7.3,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-28",
-        "yield_2y": 5.22,
-        "yield_10y": 6.61,
-        "yield_30y": 7.3,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-01-31",
-        "yield_2y": 5.24,
-        "yield_10y": 6.63,
-        "yield_30y": 7.32,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-01",
-        "yield_2y": 5.25,
-        "yield_10y": 6.64,
-        "yield_30y": 7.32,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-02",
-        "yield_2y": 5.25,
-        "yield_10y": 6.64,
-        "yield_30y": 7.32,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-03",
-        "yield_2y": 5.26,
-        "yield_10y": 6.65,
-        "yield_30y": 7.33,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-04",
-        "yield_2y": 5.27,
-        "yield_10y": 6.65,
-        "yield_30y": 7.33,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-07",
-        "yield_2y": 5.29,
-        "yield_10y": 6.67,
-        "yield_30y": 7.34,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-08",
-        "yield_2y": 5.29,
-        "yield_10y": 6.68,
-        "yield_30y": 7.35,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-09",
-        "yield_2y": 5.3,
-        "yield_10y": 6.68,
-        "yield_30y": 7.35,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-10",
-        "yield_2y": 5.3,
-        "yield_10y": 6.69,
-        "yield_30y": 7.35,
-        "spread_10_2": 1.39,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-11",
-        "yield_2y": 5.31,
-        "yield_10y": 6.69,
-        "yield_30y": 7.36,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-14",
-        "yield_2y": 5.33,
-        "yield_10y": 6.71,
-        "yield_30y": 7.37,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-15",
-        "yield_2y": 5.34,
-        "yield_10y": 6.72,
-        "yield_30y": 7.37,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-16",
-        "yield_2y": 5.34,
-        "yield_10y": 6.72,
-        "yield_30y": 7.37,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-17",
-        "yield_2y": 5.35,
-        "yield_10y": 6.73,
-        "yield_30y": 7.38,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-18",
-        "yield_2y": 5.35,
-        "yield_10y": 6.73,
-        "yield_30y": 7.38,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-22",
-        "yield_2y": 5.38,
-        "yield_10y": 6.76,
-        "yield_30y": 7.4,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-23",
-        "yield_2y": 5.38,
-        "yield_10y": 6.76,
-        "yield_30y": 7.4,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-24",
-        "yield_2y": 5.39,
-        "yield_10y": 6.77,
-        "yield_30y": 7.4,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-25",
-        "yield_2y": 5.4,
-        "yield_10y": 6.77,
-        "yield_30y": 7.41,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-02-28",
-        "yield_2y": 5.42,
-        "yield_10y": 6.79,
-        "yield_30y": 7.42,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-01",
-        "yield_2y": 5.42,
-        "yield_10y": 6.8,
-        "yield_30y": 7.42,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-02",
-        "yield_2y": 5.43,
-        "yield_10y": 6.8,
-        "yield_30y": 7.43,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-03",
-        "yield_2y": 5.43,
-        "yield_10y": 6.81,
-        "yield_30y": 7.43,
-        "spread_10_2": 1.38,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-04",
-        "yield_2y": 5.44,
-        "yield_10y": 6.81,
-        "yield_30y": 7.43,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-07",
-        "yield_2y": 5.46,
-        "yield_10y": 6.83,
-        "yield_30y": 7.45,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-08",
-        "yield_2y": 5.47,
-        "yield_10y": 6.84,
-        "yield_30y": 7.45,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-09",
-        "yield_2y": 5.47,
-        "yield_10y": 6.84,
-        "yield_30y": 7.45,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-10",
-        "yield_2y": 5.48,
-        "yield_10y": 6.85,
-        "yield_30y": 7.46,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-11",
-        "yield_2y": 5.48,
-        "yield_10y": 6.85,
-        "yield_30y": 7.46,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-14",
-        "yield_2y": 5.5,
-        "yield_10y": 6.87,
-        "yield_30y": 7.47,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-15",
-        "yield_2y": 5.51,
-        "yield_10y": 6.88,
-        "yield_30y": 7.48,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-16",
-        "yield_2y": 5.51,
-        "yield_10y": 6.88,
-        "yield_30y": 7.48,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-17",
-        "yield_2y": 5.52,
-        "yield_10y": 6.89,
-        "yield_30y": 7.48,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-18",
-        "yield_2y": 5.53,
-        "yield_10y": 6.9,
-        "yield_30y": 7.49,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-21",
-        "yield_2y": 5.55,
-        "yield_10y": 6.91,
-        "yield_30y": 7.5,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-22",
-        "yield_2y": 5.55,
-        "yield_10y": 6.92,
-        "yield_30y": 7.5,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-23",
-        "yield_2y": 5.56,
-        "yield_10y": 6.92,
-        "yield_30y": 7.5,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-24",
-        "yield_2y": 5.56,
-        "yield_10y": 6.93,
-        "yield_30y": 7.51,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-25",
-        "yield_2y": 5.57,
-        "yield_10y": 6.94,
-        "yield_30y": 7.51,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-28",
-        "yield_2y": 5.59,
-        "yield_10y": 6.95,
-        "yield_30y": 7.52,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-29",
-        "yield_2y": 5.6,
-        "yield_10y": 6.96,
-        "yield_30y": 7.53,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-30",
-        "yield_2y": 5.6,
-        "yield_10y": 6.96,
-        "yield_30y": 7.53,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-03-31",
-        "yield_2y": 5.61,
-        "yield_10y": 6.97,
-        "yield_30y": 7.53,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-01",
-        "yield_2y": 5.61,
-        "yield_10y": 6.98,
-        "yield_30y": 7.54,
-        "spread_10_2": 1.37,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-04",
-        "yield_2y": 5.63,
-        "yield_10y": 6.99,
-        "yield_30y": 7.55,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-05",
-        "yield_2y": 5.64,
-        "yield_10y": 7.0,
-        "yield_30y": 7.55,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-06",
-        "yield_2y": 5.65,
-        "yield_10y": 7.01,
-        "yield_30y": 7.56,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-07",
-        "yield_2y": 5.65,
-        "yield_10y": 7.01,
-        "yield_30y": 7.56,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-08",
-        "yield_2y": 5.66,
-        "yield_10y": 7.02,
-        "yield_30y": 7.56,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-11",
-        "yield_2y": 5.68,
-        "yield_10y": 7.03,
-        "yield_30y": 7.58,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-12",
-        "yield_2y": 5.68,
-        "yield_10y": 7.04,
-        "yield_30y": 7.58,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-13",
-        "yield_2y": 5.69,
-        "yield_10y": 7.05,
-        "yield_30y": 7.58,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-14",
-        "yield_2y": 5.69,
-        "yield_10y": 7.05,
-        "yield_30y": 7.59,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-18",
-        "yield_2y": 5.72,
-        "yield_10y": 7.07,
-        "yield_30y": 7.6,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-19",
-        "yield_2y": 5.73,
-        "yield_10y": 7.08,
-        "yield_30y": 7.61,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-20",
-        "yield_2y": 5.73,
-        "yield_10y": 7.09,
-        "yield_30y": 7.61,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-21",
-        "yield_2y": 5.74,
-        "yield_10y": 7.09,
-        "yield_30y": 7.61,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-22",
-        "yield_2y": 5.74,
-        "yield_10y": 7.1,
-        "yield_30y": 7.62,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-25",
-        "yield_2y": 5.76,
-        "yield_10y": 7.12,
-        "yield_30y": 7.63,
-        "spread_10_2": 1.36,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-26",
-        "yield_2y": 5.77,
-        "yield_10y": 7.12,
-        "yield_30y": 7.63,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-27",
-        "yield_2y": 5.78,
-        "yield_10y": 7.13,
-        "yield_30y": 7.64,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-28",
-        "yield_2y": 5.78,
-        "yield_10y": 7.13,
-        "yield_30y": 7.64,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-04-29",
-        "yield_2y": 5.79,
-        "yield_10y": 7.14,
-        "yield_30y": 7.64,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-05-02",
-        "yield_2y": 5.81,
-        "yield_10y": 7.16,
-        "yield_30y": 7.65,
-        "spread_10_2": 1.35,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-05-03",
-        "yield_2y": 5.83,
-        "yield_10y": 7.17,
-        "yield_30y": 7.66,
-        "spread_10_2": 1.34,
-        "repo_rate": 4.0
-      },
-      {
-        "date": "2022-05-04",
-        "yield_2y": 5.84,
-        "yield_10y": 7.17,
-        "yield_30y": 7.66,
-        "spread_10_2": 1.33,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-05",
-        "yield_2y": 5.85,
-        "yield_10y": 7.18,
-        "yield_30y": 7.67,
-        "spread_10_2": 1.33,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-06",
-        "yield_2y": 5.87,
-        "yield_10y": 7.19,
-        "yield_30y": 7.67,
-        "spread_10_2": 1.32,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-09",
-        "yield_2y": 5.91,
-        "yield_10y": 7.21,
-        "yield_30y": 7.68,
-        "spread_10_2": 1.3,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-10",
-        "yield_2y": 5.92,
-        "yield_10y": 7.22,
-        "yield_30y": 7.68,
-        "spread_10_2": 1.3,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-11",
-        "yield_2y": 5.93,
-        "yield_10y": 7.23,
-        "yield_30y": 7.69,
-        "spread_10_2": 1.3,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-12",
-        "yield_2y": 5.95,
-        "yield_10y": 7.23,
-        "yield_30y": 7.69,
-        "spread_10_2": 1.28,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-13",
-        "yield_2y": 5.96,
-        "yield_10y": 7.24,
-        "yield_30y": 7.7,
-        "spread_10_2": 1.28,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-16",
-        "yield_2y": 6.0,
-        "yield_10y": 7.26,
-        "yield_30y": 7.71,
-        "spread_10_2": 1.26,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-17",
-        "yield_2y": 6.01,
-        "yield_10y": 7.27,
-        "yield_30y": 7.71,
-        "spread_10_2": 1.26,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-18",
-        "yield_2y": 6.03,
-        "yield_10y": 7.28,
-        "yield_30y": 7.71,
-        "spread_10_2": 1.25,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-19",
-        "yield_2y": 6.04,
-        "yield_10y": 7.29,
-        "yield_30y": 7.72,
-        "spread_10_2": 1.25,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-20",
-        "yield_2y": 6.05,
-        "yield_10y": 7.29,
-        "yield_30y": 7.72,
-        "spread_10_2": 1.24,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-23",
-        "yield_2y": 6.09,
-        "yield_10y": 7.32,
-        "yield_30y": 7.73,
-        "spread_10_2": 1.23,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-24",
-        "yield_2y": 6.11,
-        "yield_10y": 7.32,
-        "yield_30y": 7.74,
-        "spread_10_2": 1.21,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-25",
-        "yield_2y": 6.12,
-        "yield_10y": 7.33,
-        "yield_30y": 7.74,
-        "spread_10_2": 1.21,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-26",
-        "yield_2y": 6.13,
-        "yield_10y": 7.34,
-        "yield_30y": 7.74,
-        "spread_10_2": 1.21,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-27",
-        "yield_2y": 6.15,
-        "yield_10y": 7.35,
-        "yield_30y": 7.75,
-        "spread_10_2": 1.2,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-05-31",
-        "yield_2y": 6.2,
-        "yield_10y": 7.38,
-        "yield_30y": 7.76,
-        "spread_10_2": 1.18,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-06-01",
-        "yield_2y": 6.21,
-        "yield_10y": 7.38,
-        "yield_30y": 7.77,
-        "spread_10_2": 1.17,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-06-02",
-        "yield_2y": 6.23,
-        "yield_10y": 7.39,
-        "yield_30y": 7.77,
-        "spread_10_2": 1.16,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-06-03",
-        "yield_2y": 6.24,
-        "yield_10y": 7.4,
-        "yield_30y": 7.77,
-        "spread_10_2": 1.16,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-06-06",
-        "yield_2y": 6.28,
-        "yield_10y": 7.42,
-        "yield_30y": 7.79,
-        "spread_10_2": 1.14,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-06-07",
-        "yield_2y": 6.29,
-        "yield_10y": 7.43,
-        "yield_30y": 7.79,
-        "spread_10_2": 1.14,
-        "repo_rate": 4.4
-      },
-      {
-        "date": "2022-06-08",
-        "yield_2y": 6.31,
-        "yield_10y": 7.44,
-        "yield_30y": 7.79,
-        "spread_10_2": 1.13,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-09",
-        "yield_2y": 6.32,
-        "yield_10y": 7.44,
-        "yield_30y": 7.8,
-        "spread_10_2": 1.12,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-10",
-        "yield_2y": 6.33,
-        "yield_10y": 7.45,
-        "yield_30y": 7.8,
-        "spread_10_2": 1.12,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-13",
-        "yield_2y": 6.37,
-        "yield_10y": 7.47,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.1,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-14",
-        "yield_2y": 6.39,
-        "yield_10y": 7.48,
-        "yield_30y": 7.82,
-        "spread_10_2": 1.09,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-15",
-        "yield_2y": 6.4,
-        "yield_10y": 7.49,
-        "yield_30y": 7.82,
-        "spread_10_2": 1.09,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-16",
-        "yield_2y": 6.4,
-        "yield_10y": 7.49,
-        "yield_30y": 7.82,
-        "spread_10_2": 1.09,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-17",
-        "yield_2y": 6.41,
-        "yield_10y": 7.49,
-        "yield_30y": 7.82,
-        "spread_10_2": 1.08,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-21",
-        "yield_2y": 6.43,
-        "yield_10y": 7.49,
-        "yield_30y": 7.82,
-        "spread_10_2": 1.06,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-22",
-        "yield_2y": 6.43,
-        "yield_10y": 7.49,
-        "yield_30y": 7.82,
-        "spread_10_2": 1.06,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-23",
-        "yield_2y": 6.43,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.05,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-24",
-        "yield_2y": 6.44,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.04,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-27",
-        "yield_2y": 6.45,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.03,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-28",
-        "yield_2y": 6.45,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.03,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-29",
-        "yield_2y": 6.46,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.02,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-06-30",
-        "yield_2y": 6.46,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.02,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-01",
-        "yield_2y": 6.47,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.01,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-05",
-        "yield_2y": 6.48,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 1.0,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-06",
-        "yield_2y": 6.49,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 0.99,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-07",
-        "yield_2y": 6.49,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 0.99,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-08",
-        "yield_2y": 6.5,
-        "yield_10y": 7.48,
-        "yield_30y": 7.81,
-        "spread_10_2": 0.98,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-11",
-        "yield_2y": 6.51,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.96,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-12",
-        "yield_2y": 6.51,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.96,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-13",
-        "yield_2y": 6.52,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.95,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-14",
-        "yield_2y": 6.52,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.95,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-15",
-        "yield_2y": 6.53,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.94,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-18",
-        "yield_2y": 6.54,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.93,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-19",
-        "yield_2y": 6.54,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.93,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-20",
-        "yield_2y": 6.55,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.92,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-21",
-        "yield_2y": 6.55,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.92,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-22",
-        "yield_2y": 6.55,
-        "yield_10y": 7.47,
-        "yield_30y": 7.8,
-        "spread_10_2": 0.92,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-25",
-        "yield_2y": 6.57,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.89,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-26",
-        "yield_2y": 6.57,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.89,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-27",
-        "yield_2y": 6.58,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.88,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-28",
-        "yield_2y": 6.58,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.88,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-07-29",
-        "yield_2y": 6.58,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.88,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-08-01",
-        "yield_2y": 6.6,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.86,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-08-02",
-        "yield_2y": 6.6,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.86,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-08-03",
-        "yield_2y": 6.6,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.86,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-08-04",
-        "yield_2y": 6.61,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.85,
-        "repo_rate": 4.9
-      },
-      {
-        "date": "2022-08-05",
-        "yield_2y": 6.61,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.85,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-08",
-        "yield_2y": 6.62,
-        "yield_10y": 7.46,
-        "yield_30y": 7.79,
-        "spread_10_2": 0.84,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-09",
-        "yield_2y": 6.63,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.82,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-10",
-        "yield_2y": 6.63,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.82,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-11",
-        "yield_2y": 6.64,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.81,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-12",
-        "yield_2y": 6.64,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.81,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-15",
-        "yield_2y": 6.65,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.8,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-16",
-        "yield_2y": 6.66,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.79,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-17",
-        "yield_2y": 6.66,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.79,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-18",
-        "yield_2y": 6.67,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.78,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-19",
-        "yield_2y": 6.67,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.78,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-22",
-        "yield_2y": 6.68,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.77,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-23",
-        "yield_2y": 6.69,
-        "yield_10y": 7.45,
-        "yield_30y": 7.78,
-        "spread_10_2": 0.76,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-24",
-        "yield_2y": 6.69,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.75,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-25",
-        "yield_2y": 6.7,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.74,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-26",
-        "yield_2y": 6.7,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.74,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-29",
-        "yield_2y": 6.71,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.73,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-30",
-        "yield_2y": 6.72,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.72,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-08-31",
-        "yield_2y": 6.72,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.72,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-01",
-        "yield_2y": 6.72,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.72,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-02",
-        "yield_2y": 6.73,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.71,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-06",
-        "yield_2y": 6.75,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.69,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-07",
-        "yield_2y": 6.75,
-        "yield_10y": 7.44,
-        "yield_30y": 7.77,
-        "spread_10_2": 0.69,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-08",
-        "yield_2y": 6.75,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.68,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-09",
-        "yield_2y": 6.76,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.67,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-12",
-        "yield_2y": 6.77,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.66,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-13",
-        "yield_2y": 6.77,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.66,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-14",
-        "yield_2y": 6.78,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.65,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-15",
-        "yield_2y": 6.78,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.65,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-16",
-        "yield_2y": 6.79,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.64,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-19",
-        "yield_2y": 6.8,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.63,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-20",
-        "yield_2y": 6.8,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.63,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-21",
-        "yield_2y": 6.81,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.62,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-22",
-        "yield_2y": 6.81,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.62,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-23",
-        "yield_2y": 6.82,
-        "yield_10y": 7.43,
-        "yield_30y": 7.76,
-        "spread_10_2": 0.61,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-26",
-        "yield_2y": 6.83,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.59,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-27",
-        "yield_2y": 6.83,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.59,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-28",
-        "yield_2y": 6.84,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.58,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-29",
-        "yield_2y": 6.84,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.58,
-        "repo_rate": 5.4
-      },
-      {
-        "date": "2022-09-30",
-        "yield_2y": 6.85,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.57,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-03",
-        "yield_2y": 6.85,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.57,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-04",
-        "yield_2y": 6.86,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.56,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-05",
-        "yield_2y": 6.86,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.56,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-06",
-        "yield_2y": 6.86,
-        "yield_10y": 7.42,
-        "yield_30y": 7.75,
-        "spread_10_2": 0.56,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-07",
-        "yield_2y": 6.86,
-        "yield_10y": 7.42,
-        "yield_30y": 7.74,
-        "spread_10_2": 0.56,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-11",
-        "yield_2y": 6.87,
-        "yield_10y": 7.42,
-        "yield_30y": 7.74,
-        "spread_10_2": 0.55,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-12",
-        "yield_2y": 6.88,
-        "yield_10y": 7.42,
-        "yield_30y": 7.74,
-        "spread_10_2": 0.54,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-13",
-        "yield_2y": 6.88,
-        "yield_10y": 7.42,
-        "yield_30y": 7.74,
-        "spread_10_2": 0.54,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-14",
-        "yield_2y": 6.88,
-        "yield_10y": 7.42,
-        "yield_30y": 7.74,
-        "spread_10_2": 0.54,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-17",
-        "yield_2y": 6.89,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.53,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-18",
-        "yield_2y": 6.89,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.53,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-19",
-        "yield_2y": 6.89,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.53,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-20",
-        "yield_2y": 6.89,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.53,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-21",
-        "yield_2y": 6.9,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.52,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-24",
-        "yield_2y": 6.9,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.52,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-25",
-        "yield_2y": 6.91,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.51,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-26",
-        "yield_2y": 6.91,
-        "yield_10y": 7.42,
-        "yield_30y": 7.73,
-        "spread_10_2": 0.51,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-27",
-        "yield_2y": 6.91,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.52,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-28",
-        "yield_2y": 6.91,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.52,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-10-31",
-        "yield_2y": 6.92,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.51,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-01",
-        "yield_2y": 6.92,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.51,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-02",
-        "yield_2y": 6.92,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.51,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-03",
-        "yield_2y": 6.93,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.5,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-04",
-        "yield_2y": 6.93,
-        "yield_10y": 7.43,
-        "yield_30y": 7.72,
-        "spread_10_2": 0.5,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-07",
-        "yield_2y": 6.94,
-        "yield_10y": 7.43,
-        "yield_30y": 7.71,
-        "spread_10_2": 0.49,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-08",
-        "yield_2y": 6.94,
-        "yield_10y": 7.43,
-        "yield_30y": 7.71,
-        "spread_10_2": 0.49,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-09",
-        "yield_2y": 6.94,
-        "yield_10y": 7.43,
-        "yield_30y": 7.71,
-        "spread_10_2": 0.49,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-10",
-        "yield_2y": 6.94,
-        "yield_10y": 7.43,
-        "yield_30y": 7.71,
-        "spread_10_2": 0.49,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-14",
-        "yield_2y": 6.95,
-        "yield_10y": 7.43,
-        "yield_30y": 7.71,
-        "spread_10_2": 0.48,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-15",
-        "yield_2y": 6.95,
-        "yield_10y": 7.43,
-        "yield_30y": 7.71,
-        "spread_10_2": 0.48,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-16",
-        "yield_2y": 6.96,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.47,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-17",
-        "yield_2y": 6.96,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.47,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-18",
-        "yield_2y": 6.96,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.47,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-21",
-        "yield_2y": 6.97,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.46,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-22",
-        "yield_2y": 6.97,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.46,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-23",
-        "yield_2y": 6.97,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.46,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-25",
-        "yield_2y": 6.98,
-        "yield_10y": 7.43,
-        "yield_30y": 7.7,
-        "spread_10_2": 0.45,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-28",
-        "yield_2y": 6.98,
-        "yield_10y": 7.43,
-        "yield_30y": 7.69,
-        "spread_10_2": 0.45,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-29",
-        "yield_2y": 6.99,
-        "yield_10y": 7.43,
-        "yield_30y": 7.69,
-        "spread_10_2": 0.44,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-11-30",
-        "yield_2y": 6.99,
-        "yield_10y": 7.43,
-        "yield_30y": 7.69,
-        "spread_10_2": 0.44,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-12-01",
-        "yield_2y": 6.99,
-        "yield_10y": 7.43,
-        "yield_30y": 7.69,
-        "spread_10_2": 0.44,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-12-02",
-        "yield_2y": 6.99,
-        "yield_10y": 7.43,
-        "yield_30y": 7.69,
-        "spread_10_2": 0.44,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-12-05",
-        "yield_2y": 7.0,
-        "yield_10y": 7.43,
-        "yield_30y": 7.69,
-        "spread_10_2": 0.43,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-12-06",
-        "yield_2y": 7.0,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.43,
-        "repo_rate": 5.9
-      },
-      {
-        "date": "2022-12-07",
-        "yield_2y": 7.01,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.42,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-08",
-        "yield_2y": 7.01,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.42,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-09",
-        "yield_2y": 7.01,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.42,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-12",
-        "yield_2y": 7.02,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.41,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-13",
-        "yield_2y": 7.02,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.41,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-14",
-        "yield_2y": 7.02,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.41,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-15",
-        "yield_2y": 7.02,
-        "yield_10y": 7.43,
-        "yield_30y": 7.68,
-        "spread_10_2": 0.41,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-16",
-        "yield_2y": 7.03,
-        "yield_10y": 7.44,
-        "yield_30y": 7.67,
-        "spread_10_2": 0.41,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-19",
-        "yield_2y": 7.03,
-        "yield_10y": 7.44,
-        "yield_30y": 7.67,
-        "spread_10_2": 0.41,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-20",
-        "yield_2y": 7.04,
-        "yield_10y": 7.44,
-        "yield_30y": 7.67,
-        "spread_10_2": 0.4,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-21",
-        "yield_2y": 7.04,
-        "yield_10y": 7.44,
-        "yield_30y": 7.67,
-        "spread_10_2": 0.4,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-22",
-        "yield_2y": 7.04,
-        "yield_10y": 7.44,
-        "yield_30y": 7.67,
-        "spread_10_2": 0.4,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-23",
-        "yield_2y": 7.04,
-        "yield_10y": 7.44,
-        "yield_30y": 7.67,
-        "spread_10_2": 0.4,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-27",
-        "yield_2y": 7.05,
-        "yield_10y": 7.44,
-        "yield_30y": 7.66,
-        "spread_10_2": 0.39,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-28",
-        "yield_2y": 7.05,
-        "yield_10y": 7.44,
-        "yield_30y": 7.66,
-        "spread_10_2": 0.39,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-29",
-        "yield_2y": 7.06,
-        "yield_10y": 7.44,
-        "yield_30y": 7.66,
-        "spread_10_2": 0.38,
-        "repo_rate": 6.25
-      },
-      {
-        "date": "2022-12-30",
-        "yield_2y": 7.06,
-        "yield_10y": 7.44,
-        "yield_30y": 7.66,
-        "spread_10_2": 0.38,
-        "repo_rate": 6.25
-      },
       {
         "date": "2023-01-03",
         "yield_2y": 7.07,
@@ -20142,6 +16166,14 @@
         "yield_30y": 7.61,
         "spread_10_2": 0.6,
         "repo_rate": 5.5
+      },
+      {
+        "date": "2026-12-31",
+        "yield_2y": 6.48,
+        "yield_10y": 7.08,
+        "yield_30y": 7.61,
+        "spread_10_2": 0.6,
+        "repo_rate": 5.5
       }
     ]
   },
@@ -21106,17 +17138,13 @@
   "markets": {
     "USD_JPY": {
       "symbol": "JPY=X",
-      "current_price": 162.837,
-      "prev_day_price": 162.736,
-      "abs_change": 0.101,
-      "pct_change": 0.06,
-      "month_abs_change": 3.226,
-      "month_pct_change": 2.02,
+      "current_price": 162.55,
+      "prev_day_price": 162.427,
+      "abs_change": 0.123,
+      "pct_change": 0.08,
+      "month_abs_change": 1.84,
+      "month_pct_change": 1.14,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 115.063
-        },
         {
           "date": "2022-01-03",
           "price": 115.142
@@ -26307,7 +22335,11 @@
         },
         {
           "date": "2026-12-31",
-          "price": 162.837
+          "price": 162.427
+        },
+        {
+          "date": "2027-01-01",
+          "price": 162.55
         }
       ],
       "name": "USD / JPY",
@@ -26316,17 +22348,13 @@
     },
     "USD_INR": {
       "symbol": "USDINR=X",
-      "current_price": 93.58,
-      "prev_day_price": 93.573,
-      "abs_change": 0.007,
-      "pct_change": 0.01,
-      "month_abs_change": 1.311,
-      "month_pct_change": 1.42,
+      "current_price": 93.642,
+      "prev_day_price": 93.681,
+      "abs_change": -0.038,
+      "pct_change": -0.04,
+      "month_abs_change": 1.117,
+      "month_pct_change": 1.21,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 74.431
-        },
         {
           "date": "2022-01-03",
           "price": 74.514
@@ -31517,7 +27545,11 @@
         },
         {
           "date": "2026-12-31",
-          "price": 93.58
+          "price": 93.681
+        },
+        {
+          "date": "2027-01-01",
+          "price": 93.643
         }
       ],
       "name": "USD / INR",
@@ -31526,17 +27558,13 @@
     },
     "EUR_USD": {
       "symbol": "EURUSD=X",
-      "current_price": 1.056,
-      "prev_day_price": 1.063,
-      "abs_change": -0.007,
-      "pct_change": -0.62,
-      "month_abs_change": -0.032,
-      "month_pct_change": -2.9,
+      "current_price": 1.055,
+      "prev_day_price": 1.06,
+      "abs_change": -0.005,
+      "pct_change": -0.45,
+      "month_abs_change": -0.031,
+      "month_pct_change": -2.84,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 1.133
-        },
         {
           "date": "2022-01-03",
           "price": 1.137
@@ -36727,7 +32755,11 @@
         },
         {
           "date": "2026-12-31",
-          "price": 1.056
+          "price": 1.06
+        },
+        {
+          "date": "2027-01-01",
+          "price": 1.055
         }
       ],
       "name": "EUR / USD",
@@ -36736,17 +32768,13 @@
     },
     "GBP_USD": {
       "symbol": "GBPUSD=X",
-      "current_price": 1.269,
-      "prev_day_price": 1.273,
-      "abs_change": -0.004,
-      "pct_change": -0.3,
+      "current_price": 1.267,
+      "prev_day_price": 1.27,
+      "abs_change": -0.003,
+      "pct_change": -0.26,
       "month_abs_change": -0.035,
-      "month_pct_change": -2.67,
+      "month_pct_change": -2.71,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 1.35
-        },
         {
           "date": "2022-01-03",
           "price": 1.352
@@ -41937,7 +37965,11 @@
         },
         {
           "date": "2026-12-31",
-          "price": 1.269
+          "price": 1.27
+        },
+        {
+          "date": "2027-01-01",
+          "price": 1.267
         }
       ],
       "name": "GBP / USD",
@@ -41946,17 +37978,13 @@
     },
     "SP500": {
       "symbol": "^GSPC",
-      "current_price": 7250.61,
+      "current_price": 7265.61,
       "prev_day_price": 7331.44,
-      "abs_change": -80.83,
-      "pct_change": -1.1,
-      "month_abs_change": -153.59,
-      "month_pct_change": -2.07,
+      "abs_change": -65.83,
+      "pct_change": -0.9,
+      "month_abs_change": -138.59,
+      "month_pct_change": -1.87,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 4766.18
-        },
         {
           "date": "2022-01-03",
           "price": 4796.56
@@ -46971,7 +42999,7 @@
         },
         {
           "date": "2026-12-31",
-          "price": 7250.61
+          "price": 7265.61
         }
       ],
       "name": "S&P 500",
@@ -46980,17 +43008,13 @@
     },
     "NASDAQ100": {
       "symbol": "^NDX",
-      "current_price": 27159.346,
+      "current_price": 27264.361,
       "prev_day_price": 27555.18,
-      "abs_change": -395.834,
-      "pct_change": -1.44,
-      "month_abs_change": -364.424,
-      "month_pct_change": -1.32,
+      "abs_change": -290.819,
+      "pct_change": -1.06,
+      "month_abs_change": -259.409,
+      "month_pct_change": -0.94,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 16320.08
-        },
         {
           "date": "2022-01-03",
           "price": 16501.77
@@ -52005,7 +48029,7 @@
         },
         {
           "date": "2026-12-31",
-          "price": 27159.346
+          "price": 27264.359
         }
       ],
       "name": "Nasdaq 100",
@@ -52014,17 +48038,13 @@
     },
     "NIFTY50": {
       "symbol": "^NSEI",
-      "current_price": 25309.9,
-      "prev_day_price": 25078.65,
-      "abs_change": 231.25,
-      "pct_change": 0.92,
-      "month_abs_change": -583.35,
-      "month_pct_change": -2.25,
+      "current_price": 25300.95,
+      "prev_day_price": 25309.9,
+      "abs_change": -8.95,
+      "pct_change": -0.04,
+      "month_abs_change": -369.05,
+      "month_pct_change": -1.44,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 17354.051
-        },
         {
           "date": "2022-01-03",
           "price": 17625.699
@@ -56956,6 +52976,10 @@
         {
           "date": "2026-12-31",
           "price": 25309.9
+        },
+        {
+          "date": "2027-01-01",
+          "price": 25300.949
         }
       ],
       "name": "Nifty 50",
@@ -56964,12 +52988,12 @@
     },
     "VIX": {
       "symbol": "^VIX",
-      "current_price": 18.39,
+      "current_price": 17.69,
       "prev_day_price": 16.82,
-      "abs_change": 1.57,
-      "pct_change": 9.33,
-      "month_abs_change": -0.87,
-      "month_pct_change": -4.52,
+      "abs_change": 0.87,
+      "pct_change": 5.17,
+      "month_abs_change": -1.57,
+      "month_pct_change": -8.15,
       "timeseries": [
         {
           "date": "2021-12-31",
@@ -62001,7 +58025,7 @@
         },
         {
           "date": "2026-12-31",
-          "price": 18.39
+          "price": 17.69
         }
       ],
       "name": "CBOE Volatility Index (VIX)",
@@ -62010,17 +58034,13 @@
     },
     "GOLD": {
       "symbol": "GC=F",
-      "current_price": 3581.8,
+      "current_price": 3588.9,
       "prev_day_price": 3533.6,
-      "abs_change": 48.2,
-      "pct_change": 1.36,
-      "month_abs_change": -45.9,
-      "month_pct_change": -1.27,
+      "abs_change": 55.3,
+      "pct_change": 1.56,
+      "month_abs_change": -38.8,
+      "month_pct_change": -1.07,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 1828.6
-        },
         {
           "date": "2022-01-03",
           "price": 1800.1
@@ -67047,7 +63067,7 @@
         },
         {
           "date": "2026-12-31",
-          "price": 3581.8
+          "price": 3596.7
         }
       ],
       "name": "Gold (Comex)",
@@ -67056,17 +63076,13 @@
     },
     "BRENT_OIL": {
       "symbol": "BZ=F",
-      "current_price": 89.95,
+      "current_price": 90.26,
       "prev_day_price": 87.03,
-      "abs_change": 2.92,
-      "pct_change": 3.36,
-      "month_abs_change": -4.84,
-      "month_pct_change": -5.11,
+      "abs_change": 3.23,
+      "pct_change": 3.71,
+      "month_abs_change": -4.53,
+      "month_pct_change": -4.78,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 77.78
-        },
         {
           "date": "2022-01-03",
           "price": 78.98
@@ -72093,7 +68109,7 @@
         },
         {
           "date": "2026-12-31",
-          "price": 89.95
+          "price": 90.33
         }
       ],
       "name": "Brent Crude Oil",
@@ -72102,17 +68118,13 @@
     },
     "WTI_OIL": {
       "symbol": "CL=F",
-      "current_price": 81.16,
+      "current_price": 80.64,
       "prev_day_price": 76.36,
-      "abs_change": 4.8,
-      "pct_change": 6.29,
-      "month_abs_change": -5.25,
-      "month_pct_change": -6.08,
+      "abs_change": 4.28,
+      "pct_change": 5.61,
+      "month_abs_change": -5.77,
+      "month_pct_change": -6.68,
       "timeseries": [
-        {
-          "date": "2021-12-31",
-          "price": 75.21
-        },
         {
           "date": "2022-01-03",
           "price": 76.08
@@ -77135,7 +73147,7 @@
         },
         {
           "date": "2026-12-31",
-          "price": 81.16
+          "price": 80.87
         }
       ],
       "name": "WTI Crude Oil",
